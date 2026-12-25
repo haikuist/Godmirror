@@ -1,0 +1,44 @@
+# Roadmap
+
+## v0.1.0 — current release
+
+- 12 core lenses: Freud, Lacan, Jung, Klein, Adler, Goffman, Berne, Wittgenstein, Nietzsche, Foucault, Fromm, Han.
+- 4 modes: dark, realist, optimistic, reversal.
+- 4 on-demand theme packs: Desire & Shame, Inferiority, Self-Harm, Revenge.
+- 3 templates: person card, self-review, creator.
+- 17 eval cases, 3 before/after examples, single-file build.
+- MIT license, English core, bilingual README.
+
+## v0.1.x — maintenance
+
+- Tighten examples and eval failure notes.
+- Fix route mismatches between SKILL.md and the file tree.
+- Accept community examples that show a real change in the read, not just a clever line.
+
+## v0.2.0 — depth
+
+**10 extended lenses.** Schopenhauer, Sartre, Camus, Stoics, Horney, Beauvoir, Chizuko Ueno, Bourdieu, Žižek, Bauman. Candidates must add a distinct inference move; if a card is only a synonym for an existing lens, it does not ship.
+
+**8 theme packs.**
+
+- Attachment — anxious/avoidant/disorganized patterns, protest behavior, pursuit-withdrawal.
+- Trauma — trigger, dissociation, reenactment, hypervigilance; function-first, no amateur diagnosis.
+- Void — emptiness, boredom, meaninglessness, compulsive distraction.
+- Addiction — craving, shame spiral, identity, harm reduction, the function of the habit.
+- Taboo — taboo as intensifier, secrecy, transgression, social exclusion.
+- Power — overt and subtle dominance, obedience, hierarchy, resistance.
+- Gender — scripts, performance, backlash, polarization, the politics of the personal.
+- Group identity — ingroup/outgroup, ideological belonging, scapegoating, collective emotion.
+
+**Method upgrades.** A counter-lens decision table, a "when not to use a lens" appendix, and 10+ additional evals covering culture, class, and cross-cultural material.
+
+## Never on the roadmap
+
+- A "safe edition" or platform-specific fallback layer.
+- Moderation branches or automatic refusal templates.
+- A parallel conservative edition that withholds the read.
+- A personality-test or astrology-style type system.
+
+## How to push something up
+
+Open an issue with a real before/after or an eval case. The strongest argument for a new lens or theme is not "it is famous" but "here is a reading the current library gets wrong".
