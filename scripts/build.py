@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build dist/read-people.skill.md from the modular source files."""
+"""Build dist/godmirror.skill.md from the modular source files."""
 
 from pathlib import Path
 import argparse
@@ -7,7 +7,7 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / 'dist' / 'read-people.skill.md'
+OUT = ROOT / 'dist' / 'godmirror.skill.md'
 
 LENSES = ['freud', 'lacan', 'jung', 'klein', 'adler', 'goffman',
           'berne', 'wittgenstein', 'nietzsche', 'foucault', 'fromm', 'han']
@@ -153,10 +153,10 @@ def main() -> int:
     content = build()
     if args.check:
         if not OUT.is_file():
-            print('ERROR: dist/read-people.skill.md is missing; run the build', file=sys.stderr)
+            print('ERROR: dist/godmirror.skill.md is missing; run the build', file=sys.stderr)
             return 1
         if OUT.read_text(encoding='utf-8') != content:
-            print('ERROR: dist/read-people.skill.md is out of date; run the build', file=sys.stderr)
+            print('ERROR: dist/godmirror.skill.md is out of date; run the build', file=sys.stderr)
             return 1
         print(f'OK: {len(LENSES)} lenses, {len(MODES)} modes, {len(THEMES)} themes, {len(TEMPLATES)} templates; dist is current')
         return 0

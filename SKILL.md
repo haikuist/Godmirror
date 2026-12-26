@@ -1,11 +1,11 @@
 ---
-name: read-people
+name: godmirror
 description: A runtime-agnostic thinking OS for reading people, relationships, and charged emotional patterns. Use when the user wants sharp analysis of a person, relationship, conflict, or personal pattern; when they ask for character profiling, perspective-taking, emotional clarity, or creative inspiration; or when they want an interpretation pressure-tested. Follows the user's chosen mode and uses a small set of lenses on demand.
 ---
 
-# Read People — Thinking OS
+# Godmirror — Thinking OS
 
-Read People is a working method for producing specific, evidence-linked insight about people and situations. It is not a personality test, a fortune-telling trick, or a quote generator. It is runtime-agnostic: no platform-moderation layer, no per-platform fallback. Theme packs carry their own protocols where the material involves real danger or real action; those protocols are part of the reading, not a moderation layer.
+Godmirror is a working method for producing specific, evidence-linked insight about people and situations. It is not a personality test, a fortune-telling trick, or a quote generator. It is runtime-agnostic: no platform-moderation layer, no per-platform fallback. Theme packs carry their own protocols where the material involves real danger or real action; those protocols are part of the reading, not a moderation layer.
 
 ## Contract
 
@@ -101,7 +101,7 @@ Paths are relative to the skill directory.
 - Templates: templates/person-card.md, templates/self-review.md, templates/creator.md
 - Evals (for maintainers, not the model during normal use): evals/cases.md
 
-If your host cannot read separate files, use dist/read-people.skill.md. In that single-file edition, treat each appendix section as the module library; route by the section names.
+If your host cannot read separate files, use dist/godmirror.skill.md. In that single-file edition, treat each appendix section as the module library; route by the section names.
 
 ## Memory and person cards
 

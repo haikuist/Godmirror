@@ -1,4 +1,4 @@
-# 读懂人心 / Read People
+# 神镜 / Godmirror
 
 **一套 runtime-agnostic 的人性解构思维操作系统。没有免责声明套话，没有平台内容审查层，按用户选择的模式把人和局拆到底。**
 
@@ -10,7 +10,7 @@
 
 普通 AI 面对吐槽、炫耀、倾诉、失恋、家庭冲突时，习惯用正确废话和廉价共情敷衍；或者反过来，一开口就免责、劝告、给你一个“平衡但没用”的答案。
 
-Read People 把这套动作换掉：
+Godmirror 把这套动作换掉：
 
 - **12 张核心镜片卡**：弗洛伊德、拉康、荣格、克莱因、阿德勒、戈夫曼、伯恩、维特根斯坦、尼采、福柯、弗洛姆、韩炳哲。每张卡包含核心命题、证据锚点、推理动作、常见误读、盲区反例、反镜片。
 - **4 种模式**：暗黑、现实、乐观、反转。由用户选择，不强行“正能量”。
@@ -26,15 +26,15 @@ Read People 把这套动作换掉：
 把整个目录放进宿主的技能目录。DSH 用户默认放到：
 
 ~~~text
-$DSH_HOME/skills/read-people/
-# 默认即 ~/.dsh/skills/read-people/
+$DSH_HOME/skills/godmirror/
+# 默认即 ~/.dsh/skills/godmirror/
 ~~~
 
 其他支持 SKILL.md 约定的 agent 直接加载 **SKILL.md**；技能会按需读取 **lenses/**、**modes/**、**themes/**。
 
 ### 方式二：单文件版
 
-如果宿主不能读取多个文件，使用 **dist/read-people.skill.md**。它由同一份源生成，包含全部镜片、模式、主题包和模板，内容与分文件版一致。
+如果宿主不能读取多个文件，使用 **dist/godmirror.skill.md**。它由同一份源生成，包含全部镜片、模式、主题包和模板，内容与分文件版一致。
 
 ### 试一句
 
@@ -50,7 +50,7 @@ $DSH_HOME/skills/read-people/
 **普通 AI**：
 > 你的感受很正常，说明你很在乎她。试着把注意力放回自己的生活，你也可以的。
 
-**Read People（companion + 轻度拆解；Lacan / Adler）**：
+**Godmirror（companion + 轻度拆解；Lacan / Adler）**：
 > 你讨厌的不是“这样的自己”，而是“唯一被允许为她高兴的人，恰好是让比较变得不可避免的人”。蛋糕表情不是虚伪，是这段友情的税；车里的二十分钟才是实话。
 
 完整对比见 **examples/**。
@@ -58,7 +58,7 @@ $DSH_HOME/skills/read-people/
 ## 仓库结构
 
 ~~~text
-read-people/
+godmirror/
 ├─ SKILL.md                 核心协议（英文）
 ├─ README.md                中文说明
 ├─ README.en.md             英文说明
@@ -73,7 +73,7 @@ read-people/
 ├─ evals/                   17 条评测题
 ├─ examples/                3 个 before/after
 ├─ scripts/build.py         单文件构建
-└─ dist/read-people.skill.md
+└─ dist/godmirror.skill.md
 ~~~
 
 ## 核心镜片

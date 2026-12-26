@@ -10,7 +10,7 @@
 
 > Your feelings are completely valid. It is normal to feel envious when someone close to you succeeds. Try to focus on your own goals and be happy for her. Everyone moves at their own pace, and your time will come.
 
-**Read People:**
+**Godmirror:**
 
 > You do not hate that you are "like this." You hate that the only person you are allowed to be happy for is also the one whose success makes the comparison unavoidable.
 >

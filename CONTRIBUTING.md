@@ -1,6 +1,6 @@
 # Contributing
 
-Read People is a small, opinionated library. Contributions that make the reading sharper, more testable, or more useful are welcome. Contributions that turn it into a generic assistant with extra steps are not.
+Godmirror is a small, opinionated library. Contributions that make the reading sharper, more testable, or more useful are welcome. Contributions that turn it into a generic assistant with extra steps are not.
 
 ## Ground rules
 
@@ -32,7 +32,7 @@ Add it to evals/cases.md with the same four fields: user message, what the case 
 
 ## Build check
 
-The single-file edition is generated; never edit dist/read-people.skill.md by hand.
+The single-file edition is generated; never edit dist/godmirror.skill.md by hand.
 
 ~~~bash
 python3 scripts/build.py
@@ -47,4 +47,4 @@ Run the build before committing. Also verify:
 
 ## License
 
-By contributing, you agree that your contribution is licensed under MIT. Copyright remains "Read People contributors".
+By contributing, you agree that your contribution is licensed under MIT. Copyright remains "Godmirror contributors".

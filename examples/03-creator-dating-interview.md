@@ -10,7 +10,7 @@
 
 > Here is a 60-second script. Hook: "Does dating feel like a job interview? You're not alone." Body: explain that people use dating apps and feel pressure. Give 3 tips for being yourself. Conclusion: "Be authentic and the right person will find you."
 
-**Read People:**
+**Godmirror:**
 
 > **Spine:** You are not looking for a first date. You are looking for a hiring committee that will not humiliate you.
 >

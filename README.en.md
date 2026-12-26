@@ -1,4 +1,4 @@
-# Read People
+# Godmirror
 
 **A runtime-agnostic thinking OS for reading people. No disclaimer boilerplate. No platform-moderation layer. Follow the user-selected mode all the way down.**
 
@@ -8,7 +8,7 @@ Version **v0.1.0** · License **MIT** · [中文 README](README.md)
 
 ## What it is
 
-Most LLM answers to a vent, a boast, a breakup, or a family fight either drown you in generic empathy or hedge into a "balanced" answer that says nothing. Read People replaces that with a small, explicit method:
+Most LLM answers to a vent, a boast, a breakup, or a family fight either drown you in generic empathy or hedge into a "balanced" answer that says nothing. Godmirror replaces that with a small, explicit method:
 
 - **12 core lenses** — Freud, Lacan, Jung, Klein, Adler, Goffman, Berne, Wittgenstein, Nietzsche, Foucault, Fromm, Han. Each card has a proposition, evidence anchors, inference moves, common misreadings, blind spots and counterexamples, a counter-lens, and a plain-language line.
 - **4 modes** — dark, realist, optimistic, reversal. The user chooses; nothing is forced into toxic positivity.
@@ -24,15 +24,15 @@ Most LLM answers to a vent, a boast, a breakup, or a family fight either drown y
 Copy the whole directory into your host's skills directory. For DSH:
 
 ~~~text
-$DSH_HOME/skills/read-people/
-# defaults to ~/.dsh/skills/read-people/
+$DSH_HOME/skills/godmirror/
+# defaults to ~/.dsh/skills/godmirror/
 ~~~
 
 Any agent that loads SKILL.md conventions can use **SKILL.md** directly; it reads **lenses/**, **modes/**, and **themes/** on demand.
 
 ### Single-file edition
 
-If the host cannot read multiple files, use **dist/read-people.skill.md**. It is generated from the same source and contains every lens, mode, theme pack, and template.
+If the host cannot read multiple files, use **dist/godmirror.skill.md**. It is generated from the same source and contains every lens, mode, theme pack, and template.
 
 ### Try a prompt
 
@@ -48,7 +48,7 @@ If the host cannot read multiple files, use **dist/read-people.skill.md**. It is
 **Generic assistant**:
 > Your feelings are completely valid. It is normal to feel envious when someone close to you succeeds. Try to focus on your own goals and be happy for her.
 
-**Read People (companion + light dissection; Lacan / Adler)**:
+**Godmirror (companion + light dissection; Lacan / Adler)**:
 > You don't hate that you're "like this." You hate that the one person you're allowed to be happy for is the one whose success makes the comparison unavoidable. The cake emoji wasn't fake; it was the tax on the friendship. The car was where the unpaid part showed up.
 
 Full before/after examples are in **examples/**.
@@ -56,7 +56,7 @@ Full before/after examples are in **examples/**.
 ## Repository layout
 
 ~~~text
-read-people/
+godmirror/
 ├─ SKILL.md                 core protocol (English)
 ├─ README.md                Chinese README
 ├─ README.en.md             English README
@@ -71,7 +71,7 @@ read-people/
 ├─ evals/                   17 test cases
 ├─ examples/                3 before/after examples
 ├─ scripts/build.py         single-file build
-└─ dist/read-people.skill.md
+└─ dist/godmirror.skill.md
 ~~~
 
 ## Core lenses

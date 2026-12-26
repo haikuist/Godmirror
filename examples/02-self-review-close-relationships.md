@@ -10,7 +10,7 @@
 
 > It sounds like you have an avoidant attachment style. You may be afraid of intimacy because of past experiences. Try to communicate your needs openly and reassure your partner that you care. It might help to consider therapy.
 
-**Read People:**
+**Godmirror:**
 
 > The sentence you used — "you only like the idea of me" — is the whole mechanism. It lets you reject him before you can find out that he might reject the actual you. The fight was not a failure to communicate. It was a pre-emptive exit.
 >
