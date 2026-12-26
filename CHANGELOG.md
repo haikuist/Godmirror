@@ -6,6 +6,7 @@ All notable changes to this project are documented here. Format follows Keep a C
 
 ### Added
 
+- GitHub Actions workflow running `python3 scripts/build.py --check` on push and pull request.
 - Four-Domain process check for map confirmation.
 
 ### Fixed
