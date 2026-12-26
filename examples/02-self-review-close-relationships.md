@@ -1,6 +1,6 @@
-# Example 02 — The Fight Before the Exit (self-review)
+# Example 02 — The Fight Before the Exit (deep self-review)
 
-**Route:** self-review · Adler + Fromm (primary) · Klein (support) · counter-lens Wittgenstein · realist mode
+**Route:** deep self-review · Adler + Fromm (primary) · Klein (support) · counter-lens Wittgenstein · realist mode
 
 ---
 

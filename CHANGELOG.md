@@ -2,6 +2,22 @@
 
 All notable changes to this project are documented here. Format follows Keep a Changelog; versioning follows SemVer.
 
+## [0.1.2] — 2026-12-27
+
+### Added
+
+- GitHub Actions workflow running `python3 scripts/build.py --check` on push and pull request.
+- Four-Domain process check for map confirmation.
+
+### Fixed
+
+- Four-Domain Review map confirmation now proceeds to the full report when the user says the map is good or needs no changes; only an explicit request to end stops it.
+- Intent labels and output recipes now match across the protocol: companion, dissect, profile, self-review, create, ghostwrite, answer.
+- Eval rubric marks Counter-check N/A for companion, answer, and ghostwrite instead of scoring them 0.
+- Single-file edition opens with an explicit module-resolution notice; path references no longer ask for files that do not exist.
+- Self-review routing separated into light (2 lenses) and deep (4 lenses); README lens-count wording aligned with SKILL.md.
+- Agent Skills `name` lowercased to `godmirror`; install paths updated. Public display name and repo remain Godmirror.
+
 ## [0.1.1] — 2026-12-26
 
 ### Added

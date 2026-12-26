@@ -43,6 +43,8 @@ python3 scripts/build.py
 python3 scripts/build.py --check   # optional sanity output
 ~~~
 
+GitHub Actions runs `python3 scripts/build.py --check` on every push and pull request.
+
 Run the build before committing. Also verify:
 
 - Every file referenced by SKILL.md exists.

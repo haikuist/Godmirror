@@ -2,7 +2,7 @@
 
 **A runtime-agnostic thinking OS for reading people. No disclaimer boilerplate. No platform-moderation layer. Follow the user-selected mode all the way down.**
 
-Version **v0.1.1** · License **MIT** · [中文 README](README.md)
+Version **v0.1.2** · License **MIT** · [中文 README](README.md)
 
 ---
 
@@ -25,15 +25,17 @@ Most LLM answers to a vent, a boast, a breakup, or a family fight either drown y
 Copy the whole directory into your host's skills directory. For DSH:
 
 ~~~text
-$DSH_HOME/skills/Godmirror/
-# defaults to ~/.dsh/skills/Godmirror/
+$DSH_HOME/skills/godmirror/
+# defaults to ~/.dsh/skills/godmirror/
 ~~~
 
 Any agent that loads SKILL.md conventions can use **SKILL.md** directly; it reads **lenses/**, **modes/**, **themes/**, and **templates/** on demand.
 
+If the host enforces Agent Skills naming, install it in a lowercase `godmirror/` directory; the display name remains Godmirror.
+
 ### Single-file edition
 
-If the host cannot read multiple files, use **dist/Godmirror.skill.md**. It is generated from the same source and contains every lens, mode, theme pack, and template.
+If the host cannot read multiple files, use **dist/Godmirror.skill.md**. It is generated from the same source and contains every lens, mode, theme pack, and template, plus a top notice that resolves path references to the appendix modules.
 
 ### Try a prompt
 
@@ -120,7 +122,7 @@ Source note: the interview skeleton is adapted from HUMAN 3.0, keeping the four 
 ## Design principles
 
 1. **User sovereignty** — mode, stance, and intervention depth belong to the user. If they say stop analyzing, stop.
-2. **Load on demand** — 1–4 lenses for a normal answer; 1–2 theme packs only when the conversation enters deep territory.
+2. **Load on demand** — 0–2 lenses for a normal answer; up to 4 (1–2 primary + 1 support + 1 counter) for a profile or deep read; 1–2 theme packs only when the conversation enters deep territory.
 3. **Sharp, not invented** — hard claims are allowed, but they must trace back to the user's material.
 4. **Counter-lens** — every strong read is pressure-tested against a lens that could overturn it.
 5. **English core** — SKILL.md and all modules are English; only the README files are bilingual.

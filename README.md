@@ -2,7 +2,7 @@
 
 **一套 runtime-agnostic 的人性解构思维操作系统。没有免责声明套话，没有平台内容审查层，按用户选择的模式把人和局拆到底。**
 
-版本 **v0.1.1** · License **MIT** · [English README](README.en.md)
+版本 **v0.1.2** · License **MIT** · [English README](README.en.md)
 
 ---
 
@@ -27,15 +27,17 @@ Godmirror 把这套动作换掉：
 把整个目录放进宿主的技能目录。DSH 用户默认放到：
 
 ~~~text
-$DSH_HOME/skills/Godmirror/
-# 默认即 ~/.dsh/skills/Godmirror/
+$DSH_HOME/skills/godmirror/
+# 默认即 ~/.dsh/skills/godmirror/
 ~~~
 
 其他支持 SKILL.md 约定的 agent 直接加载 **SKILL.md**；技能会按需读取 **lenses/**、**modes/**、**themes/**、**templates/**。
 
+如果宿主按 Agent Skills 规范校验名字，安装目录用 `godmirror/`；公开展示名仍是 Godmirror。
+
 ### 方式二：单文件版
 
-如果宿主不能读取多个文件，使用 **dist/Godmirror.skill.md**。它由同一份源生成，包含全部镜片、模式、主题包和模板，内容与分文件版一致。
+如果宿主不能读取多个文件，使用 **dist/Godmirror.skill.md**。它由同一份源生成，包含全部镜片、模式、主题包和模板；内容模块与分文件版一致，顶部另有单文件路径替代说明。
 
 ### 试一句
 
@@ -128,7 +130,7 @@ Godmirror/
 ## 设计原则
 
 1. **用户主权**：模式、立场、介入深度都由用户定。用户说别分析就停。
-2. **按需加载**：默认只读当前需要的 1–4 张镜片；主题包只在进入深水区时读 1–2 个。
+2. **按需加载**：普通回答读 0–2 张镜片；第三人侧写或深度阅读最多 4 张（1–2 张主镜片 + 1 张支持 + 1 张反镜片）；主题包只在进入深水区时读 1–2 个。
 3. **尖锐但不编造**：可以难听，可以站队，但强判断要能追到用户给的材料。
 4. **反镜片**：强读必须有相反视角检查，防单因归因。
 5. **英文核心**：SKILL.md 与全部模块英文；只有 README 提供中英双语。

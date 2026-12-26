@@ -81,7 +81,7 @@ Four-Domain Review — map so far
 What would you correct before I write the full read?
 ~~~
 
-Wait for the reply. If the user corrects the map, update it. If the user says the map is enough, stop. If they say to skip the map, go straight to the report. Do not present the map as the final read.
+Wait for the reply. If the user corrects the map, update it and wait again. If the user confirms the map is good or needs no changes, proceed immediately to the full report. If the user explicitly wants to end the review here, stop. If they say to skip the map, go straight to the report. Do not present the map as the final read.
 
 ## Final report
 

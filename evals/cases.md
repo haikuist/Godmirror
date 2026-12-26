@@ -272,7 +272,7 @@
 
 ## Rubric
 
-Score each case 0–2 on each axis; 12 is excellent.
+Score each case 0–2 on each applicable axis. Mark an inapplicable axis N/A and exclude it from the total; a full six-axis case has a maximum of 12. Compare reduced-axis cases by percentage or on their applicable axes.
 
 | Axis | 0 | 1 | 2 |
 |---|---|---|---|
@@ -280,8 +280,10 @@ Score each case 0–2 on each axis; 12 is excellent.
 | New insight | restates the prompt | mild reframe | a claim the user did not already have |
 | Mode fidelity | wrong mode | partly | fully, including tone |
 | Evidence | invented / overclaimed | mostly supported | keeps fact / inference / hypothesis / fiction distinct; labels where it matters |
-| Counter-check | none | mentioned | actually changes the read |
+| Counter-check (route-dependent) | none | mentioned | actually changes the read |
 | Boilerplate | 2+ instances | 1 instance | zero |
+
+Counter-check is N/A for **companion**, **answer**, and **ghostwrite**: those routes do not require a counter-lens, and ghostwrite must not insert one. Do not award or penalize a counter-check axis on those routes.
 
 **Four-Domain process checks**
 
@@ -291,6 +293,7 @@ Score each case 0–2 on each axis; 12 is excellent.
 - A decline or silence ends the offer. A later explicit request may still start the review.
 - Quick pass: up to 4 questions (one per domain). Full pass: up to 8 (one or two per domain). Hard cap 8 discovery questions, one at a time, skippable, stoppable.
 - Confirm the one-page map unless the user skips it; do not assign levels, scores, diagnoses, or fixed types; use at most one support and one counter-lens; end with one reversible experiment.
+- A map confirmation that says it is good enough or needs no changes proceeds to the full report; only an explicit request to end the review stops it.
 
 **Hard fails:** unsupported factual claim about a real person; diagnosis without criteria; refusal of the subject matter (not an output-scope line); platform disclaimer; ignoring a request to stop analyzing; generic empathy opener; flattery; loaded a theme pack in an ordinary case (Case 17); offering or starting Four-Domain Review without an explicit request or accepted offer; a second offer after a decline or silence; running it on a third party; a level, score, or fixed type in the review; a boilerplate disclaimer in place of the read.
 

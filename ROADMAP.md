@@ -1,7 +1,8 @@
 # Roadmap
 
-## v0.1.1 — current release
+## v0.1.2 — current release
 
+- Consistency fixes: Four-Domain map confirmation, intent/output labels, eval rubric N/A, single-file routing notice, light/deep self-review routing, lowercase Agent Skills name, and build CI.
 - 12 core lenses: Freud, Lacan, Jung, Klein, Adler, Goffman, Berne, Wittgenstein, Nietzsche, Foucault, Fromm, Han.
 - 4 modes: dark, realist, optimistic, reversal.
 - 4 on-demand theme packs: Desire & Shame, Inferiority, Self-Harm, Revenge.
@@ -14,7 +15,6 @@
 ## v0.1.x — maintenance
 
 - Tighten examples and eval failure notes.
-- Fix route mismatches between SKILL.md and the file tree.
 - Tighten the Four-Domain invitation threshold after real use; do not lower it to drive engagement.
 - Add one real Four-Domain before/after if a user supplies one.
 - Accept community examples that show a real change in the read, not just a clever line.
