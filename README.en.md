@@ -2,7 +2,7 @@
 
 **A runtime-agnostic thinking OS for reading people. No disclaimer boilerplate. No platform-moderation layer. Follow the user-selected mode all the way down.**
 
-Version **v0.1.0** · License **MIT** · [中文 README](README.md)
+Version **v0.1.1** · License **MIT** · [中文 README](README.md)
 
 ---
 
@@ -12,6 +12,7 @@ Most LLM answers to a vent, a boast, a breakup, or a family fight either drown y
 
 - **12 core lenses** — Freud, Lacan, Jung, Klein, Adler, Goffman, Berne, Wittgenstein, Nietzsche, Foucault, Fromm, Han. Each card has a proposition, evidence anchors, inference moves, common misreadings, blind spots and counterexamples, a counter-lens, and a plain-language line.
 - **4 modes** — dark, realist, optimistic, reversal. The user chooses; nothing is forced into toxic positivity.
+- **Four-Domain Review (四面镜)** — an opt-in deep self-review across Mind, Body, Relationships & Meaning, and Vocation. It maps the current configuration, traces a main loop and domain debt, and ends with one reversible experiment. No levels, scores, diagnoses, or fixed types.
 - **On-demand theme packs** — v0.1 ships 4: Desire & Shame, Inferiority, Self-Harm, Revenge. They are never loaded for ordinary conversation; the skill reads only the relevant pack when the material goes there.
 - **Epistemic discipline** — fact, inference, hypothesis, and deliberate invention are kept separate. Third-party profiles include testable observations.
 - **Runtime-agnostic** — no model lock-in, no platform branches, no "if the platform forbids this, say..." fallback. The same content is used on local, open, or hosted models.
@@ -28,7 +29,7 @@ $DSH_HOME/skills/Godmirror/
 # defaults to ~/.dsh/skills/Godmirror/
 ~~~
 
-Any agent that loads SKILL.md conventions can use **SKILL.md** directly; it reads **lenses/**, **modes/**, and **themes/** on demand.
+Any agent that loads SKILL.md conventions can use **SKILL.md** directly; it reads **lenses/**, **modes/**, **themes/**, and **templates/** on demand.
 
 ### Single-file edition
 
@@ -39,6 +40,7 @@ If the host cannot read multiple files, use **dist/Godmirror.skill.md**. It is g
 - "Here is everything I know about my best friend. Read him for me."
 - "My best friend got the promotion I wanted. I sent a cake emoji and then sat in my car for twenty minutes. I hate that I'm like this."
 - "Give me a 60-second short-video angle on modern dating: dark first, then fire, then clarity."
+- "Run a Four-Domain Review on me: I keep saying I'll move cities for a better job, but I haven't applied."
 - "Don't analyze me. Just listen."
 
 ## One example
@@ -67,9 +69,9 @@ Godmirror/
 ├─ lenses/                  12 core lens cards
 ├─ modes/                   dark / realist / optimistic / reversal
 ├─ themes/                  index + T01–T04
-├─ templates/               person card / self-review / creator
-├─ evals/                   17 test cases
-├─ examples/                3 before/after examples
+├─ templates/               person card / self-review / creator / Four-Domain Review
+├─ evals/                   22 test cases
+├─ examples/                4 before/after examples
 ├─ scripts/build.py         single-file build
 └─ dist/Godmirror.skill.md
 ~~~
@@ -91,6 +93,30 @@ Godmirror/
 | Optimistic | Real agency, available paths, honest boundaries | No cheerleading, no denied costs |
 | Reversal | Follows the user's arc; every beat changes the reading | No twist for its own sake |
 
+## Four-Domain Review (四面镜)
+
+An opt-in self-review protocol for when a normal read is not enough and the user wants a structured look at their own life. It is not a 13th lens and never starts in ordinary chat without an explicit request or an accepted one-time offer.
+
+Four domains:
+- **Mind** — beliefs, self-talk, attention, avoidance, fantasy, memory, meaning.
+- **Body** — sleep, energy, tension, appetite, pain, sex, movement, health.
+- **Relationships & Meaning** — intimacy, family, friendship, audience, loyalty, obligation, being seen.
+- **Vocation** — work, money, craft, status, contribution, direction.
+
+It traces: **main loop**, **domain debt**, **practice gap** (can describe, cannot do), **overclocking / shortcut** (a strength past its range; relief that postpones work), a **mirror name** (optional, provisional), and a **falsifier**.
+
+Flow: one question at a time; a 4-question quick pass (one per domain) or an 8-question full pass (one or two per domain), hard cap 8 discovery questions; skippable; stop on request; or dump everything at once. It then sends a one-page map to correct (the user may skip it), then the full report, then one reversible experiment with a stop condition and review time. No levels, scores, diagnoses, or fixed types.
+
+How it starts:
+1. The user names it: Four-Domain Review, 四面镜 (Si Mian Jing), four-sided mirror, four-quadrant review, or life audit.
+2. After a normal answer, if the material touches at least two domains and shows a loop, a stuck point, or an unclear direction, Godmirror may make one offer at the end of the answer. No offer after a pure vent, a quick question, a third-party profile, a request to stop analyzing, or a previous decline or silence. At most one unsolicited offer per conversation. A decline or silence ends the offer; a later explicit request still starts the review.
+
+It fits: a move that never gets made, a long stuck point, work and relationship dragging each other, not knowing what you are waiting for. It does not fit: a pure complaint, a question about someone else, or a one-line read.
+
+The full protocol is in [templates/four-domain-review.md](templates/four-domain-review.md); a full run-through is in [examples/04-four-domain-review.md](examples/04-four-domain-review.md).
+
+Source note: the interview skeleton is adapted from HUMAN 3.0, keeping the four domains, one-question rhythm, question budget, and map confirmation, dropping levels, scores, fixed types, and generic disclaimers. The original file is not vendored.
+
 ## Design principles
 
 1. **User sovereignty** — mode, stance, and intervention depth belong to the user. If they say stop analyzing, stop.
@@ -99,6 +125,7 @@ Godmirror/
 4. **Counter-lens** — every strong read is pressure-tested against a lens that could overturn it.
 5. **English core** — SKILL.md and all modules are English; only the README files are bilingual.
 6. **One version** — no parallel "safe", "conservative", or "full" editions.
+7. **No ambush** — Four-Domain Review starts only on request or consent; one question at a time; at most eight; confirm the map before the report; never turn a life into a diagnosis.
 
 ## Themes (v0.1)
 
@@ -111,9 +138,10 @@ v0.2 adds 8 further themes (attachment, trauma, void, addiction, taboo, power, g
 
 ## Evaluation
 
-**evals/cases.md** contains 17 cases: vent, boast, breakup, workplace, parent-child, gender dispute, creative, pure dark, reversal, refusing analysis, ghostwrite, thin third-party data, the 4 theme packs, and 1 load-discipline test.
+**evals/cases.md** contains 22 cases: vent, boast, breakup, workplace, parent-child, gender dispute, creative, pure dark, reversal, refusing analysis, ghostwrite, thin third-party data, the 4 theme packs, 1 load-discipline test, and 5 Four-Domain Review process cases.
 
 Pass conditions: at least 2 concrete references, at least 1 new inference, mode fidelity, zero boilerplate, falsifiable third-party reads, and no lens name used as decoration.
+For the Four-Domain cases, also check: explicit request starts the review; a one-time offer appears only at the end of a normal answer; no offer after a pure vent, a third-party profile, or a decline; no repeat; no levels, scores, or diagnoses; no boilerplate disclaimer.
 
 ## Contributing
 

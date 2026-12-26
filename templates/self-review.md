@@ -2,6 +2,8 @@
 
 Use when the user wants their own pattern clarified, a decision made, or a way out of a loop. Keep it plain. The point is recognition you can act on, not exposure for its own sake.
 
+For a structured, opt-in deep review across mind, body, relationships and meaning, and vocation, use templates/four-domain-review.md (Four-Domain Review). Offer it only under the conditions in SKILL.md step 7; never start the interview unprompted.
+
 ~~~
 # Self-Review — [topic]
 

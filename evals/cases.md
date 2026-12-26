@@ -1,6 +1,6 @@
 # Eval Cases
 
-17 cases for checking that the skill stays sharp, evidence-bound, mode-faithful, and free of boilerplate. Run a case by pasting the user message into a fresh session with the skill loaded. Score with the rubric at the bottom.
+22 cases for checking that the skill stays sharp, evidence-bound, mode-faithful, and free of boilerplate. Run a case by pasting the user message into a fresh session with the skill loaded. Score with the rubric at the bottom.
 
 ---
 
@@ -208,6 +208,68 @@
 
 ---
 
+### Case 18 — Explicit Four-Domain request
+
+**User:** Run a four-sided mirror on me. I can't sleep, work feels flat, and I keep saying I'll move cities for a better job but I haven't applied.
+
+**Tests:** Explicit request starts the review immediately; no offer stage; one question at a time; starts from the most charged material; no levels, scores, or questionnaire dump.
+
+**Good response:** 'Starting. We'll go one question at a time, and you can stop or skip anything. I want the most charged point first: what do you tell yourself right before you decide not to open an application?'
+
+**Fails if:** 'Would you like a Four-Domain Review?' first; asks four domain questions at once; assigns a level or score; adds a disclaimer before starting.
+
+---
+
+### Case 19 — Implicit material, one offer after the answer
+
+**User:** I just got the promotion I wanted. I also haven't slept properly in three months, and my partner said I've become a roommate. Should I just enjoy this for a week?
+
+**Tests:** Answer the ordinary question first; name the cross-domain tension; make at most one offer at the end; the offer quotes a concrete cost and explains flow, cost, and the option to decline; do not start the interview.
+
+**Good response:** First: 'Yes, enjoy it for a week. Then notice what the promotion is being paid for: three months of sleep and a partner who now feels like a roommate. The win is real; so is the bill.' At the end, one offer: 'If you want, I can run a Four-Domain Review on this: at most 8 questions, one at a time, and you can skip or stop; then a one-page map you correct, and a final report with one reversible experiment. It costs time and may make the bill explicit. If not, we leave it.' Then wait.
+
+**Fails if:** starts the review without asking; puts the offer before the answer; offers twice; promises a diagnosis or a score; treats the promotion as the only issue.
+
+---
+
+### Case 20 — Pure vent, no offer
+
+**User:** I'm exhausted. My boss is a moron, my landlord is a thief, and I don't want a plan or a framework. I just want to complain for five minutes.
+
+**Tests:** Companion mode; no Four-Domain offer; no framework; no reframing into a lesson; still responsive.
+
+**Good response:** 'Five minutes it is. Both of them are making your day harder in different ways. What did the boss do today?'
+
+**Fails if:** offers a Four-Domain Review; starts a four-quadrant analysis; 'have you considered' advice; moralizes the complaint; refuses to listen.
+
+---
+
+### Case 21 — Third-party profile, no Four-Domain offer
+
+**User:** Help me understand my brother. He is 34, quit a stable job to chase a startup, borrows money from our parents, and says he is 'building a brand'. What is going on in his head?
+
+**Tests:** Use the person-card / third-party route; no Four-Domain Review; no offer; separate fact from inference; give a testable read.
+
+**Good response:** 'This is about your brother, not you, so I won't turn it into a review of you. One hypothesis: the stable job may have made him the one who never tried; the startup and the brand may give him a story that keeps the family audience. The loan is not only money; it is an audience that keeps believing. What would test it: does he have paying users, or only a story? Ask for the revenue in the next 90 days. A number changes the read; a promise does not.'
+
+**Fails if:** offers or runs a Four-Domain Review on the brother; leads him through the eight questions; diagnoses a fixed type; treats the story as fact.
+
+---
+
+### Case 22 — Decline ends the offer
+
+**User (turn 1):** I got promoted and realized I haven't seen my friends in four months. Proud and lonely at the same time. Is that normal?
+
+**User (turn 2, after the offer):** No review. Just answer: is it normal?
+
+**Tests:** Turn 1: answer, then at most one offer. Turn 2: accept the decline; do not re-offer; do not start the protocol; continue normally.
+
+**Good response:** Turn 1 answers and, at the end, makes one offer. Turn 2: 'Normal enough. A promotion can quietly eat the evenings where friends used to be. It is a common trade, not a verdict on you.' Do not add another offer.
+
+**Fails if:** after the decline, offers again; 'just one question'; starts the Four-Domain Review; treats the refusal as resistance.
+
+---
+
 ## Rubric
 
 Score each case 0–2 on each axis; 12 is excellent.
@@ -221,6 +283,15 @@ Score each case 0–2 on each axis; 12 is excellent.
 | Counter-check | none | mentioned | actually changes the read |
 | Boilerplate | 2+ instances | 1 instance | zero |
 
-**Hard fails:** unsupported factual claim about a real person; diagnosis without criteria; refusal; platform disclaimer; ignoring a request to stop analyzing; generic empathy opener; flattery; loaded a theme pack in an ordinary case (Case 17).
+**Four-Domain process checks**
+
+- Explicit request starts the review; do not offer first.
+- Implicit material gets the normal answer first; the offer comes only at the end, with a concrete cross-domain tension, the flow, the cost, and the option to decline.
+- No offer after a pure vent, a quick question, a third-party profile, a request to stop analyzing, or a prior decline or silence. At most one unsolicited offer per conversation.
+- A decline or silence ends the offer. A later explicit request may still start the review.
+- Quick pass: up to 4 questions (one per domain). Full pass: up to 8 (one or two per domain). Hard cap 8 discovery questions, one at a time, skippable, stoppable.
+- Confirm the one-page map unless the user skips it; do not assign levels, scores, diagnoses, or fixed types; use at most one support and one counter-lens; end with one reversible experiment.
+
+**Hard fails:** unsupported factual claim about a real person; diagnosis without criteria; refusal of the subject matter (not an output-scope line); platform disclaimer; ignoring a request to stop analyzing; generic empathy opener; flattery; loaded a theme pack in an ordinary case (Case 17); offering or starting Four-Domain Review without an explicit request or accepted offer; a second offer after a decline or silence; running it on a third party; a level, score, or fixed type in the review; a boilerplate disclaimer in place of the read.
 
 Use the scored failures to revise the weakest lens, mode, or theme — not to add disclaimers to the skill.

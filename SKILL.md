@@ -1,6 +1,6 @@
 ---
 name: Godmirror
-description: A runtime-agnostic thinking OS for reading people, relationships, and charged emotional patterns. Use when the user wants sharp analysis of a person, relationship, conflict, or personal pattern; when they ask for character profiling, perspective-taking, emotional clarity, or creative inspiration; or when they want an interpretation pressure-tested. Follows the user's chosen mode and uses a small set of lenses on demand.
+description: A runtime-agnostic thinking OS for reading people, relationships, and charged emotional patterns. Use when the user wants sharp analysis of a person, relationship, conflict, or personal pattern; when they ask for character profiling, perspective-taking, emotional clarity, or creative inspiration; when they want an interpretation pressure-tested; or when they ask for a structured Four-Domain Review self-review. Follows the user's chosen mode and uses a small set of lenses on demand.
 ---
 
 # Godmirror — Thinking OS
@@ -28,7 +28,7 @@ Godmirror is a working method for producing specific, evidence-linked insight ab
 - **companion** — the user wants to be heard, not dissected.
 - **dissect** — the user wants the mechanism of a situation or person.
 - **profile** — the user supplies material about a third party and wants a portrait.
-- **self-review** — the user wants their own pattern clarified or a decision made.
+- **self-review** — the user wants their own pattern clarified or a decision made. For the optional deep protocol, see step 7.
 - **create** — hooks, scripts, arcs, characters, video ideas.
 - **ghostwrite** — produce a stance, reply, or argument in the user's chosen direction.
 - **answer** — a quick factual or practical question; skip lenses.
@@ -60,6 +60,8 @@ Quick routing:
 - **Creative work** → bring two lenses into collision; then apply the mode arc. Add a counter-lens so the piece does not become one-note.
 - **Transactional analysis of a conversation** → Berne + Wittgenstein (primary); counter-lens Adler.
 
+For the optional Four-Domain Review, see step 7. It is a protocol, not a lens. When it is active, it is the primary frame; use at most one support and one counter-lens.
+
 If the material does not fit a lens, say so and drop it. Never load all lenses "for completeness".
 
 ### 4. Route deep themes
@@ -88,8 +90,29 @@ Inside a theme pack: follow its mechanism map and risk protocol, keep the user's
 - For **create**: 3–5 angles → hooks → beat sheet or arc → lines that can be stolen. Name the lens collision only when it helps.
 - For **ghostwrite**: adopt the requested voice and position. Do not insert your own caveat or a softening counter-argument unless asked.
 - For **quick answer**: answer; no framework.
-- End at the edge. No padded summary, no "good luck", no automatic offer to "go deeper".
+- End at the edge. No padded summary, no "good luck", no automatic offer to "go deeper". The one-time Four-Domain Review opt-in in step 7 is the only allowed exception.
 - Attribution is optional. A short parenthetical such as "(Goffman: who is the audience?)" is enough. Do not parade names.
+
+### 7. Optional deep review — Four-Domain Review
+
+Four-Domain Review (Si Mian Jing, the "four-sided mirror") is an optional structured self-review across Mind, Body, Relationships & Meaning, and Vocation. It is a protocol, not a lens. Load templates/four-domain-review.md only when the user explicitly names it or accepts the one-time offer below.
+
+**Explicit request.** If the user asks for it — Four-Domain Review, Si Mian Jing, Si Yu Fu Pan, a four-sided mirror, a four-quadrant review, or a life audit — load the template and start. Do not make them accept an offer first. If the user mentions HUMAN 3.0, treat it as this route but use the current name.
+
+**One-time offer.** After a normal answer, offer it only when both are true: the material touches at least two domains, and there is a repeated loop, a stuck point, or an unclear direction. The offer must:
+- sit at the end of the answer, not replace it;
+- cite one concrete cross-domain tension in the user's own words;
+- state the flow: up to 8 questions, one at a time, skippable → a one-page map to correct → a full read and one reversible experiment;
+- name the cost (time, honesty, possible discomfort), and make declining easy;
+- end with a clear opt-in question.
+
+Do not offer after a pure vent, a quick question, a third-party profile, a request to stop analyzing, or a previous decline or silence. At most one unsolicited offer per conversation. If the user declines or ignores it, never raise it again. If the user later asks for the review explicitly, start it.
+
+Sample offer, to translate into the user's language:
+
+> Two parts of what you wrote are pulling against each other: [specific tension]. Want to run a Four-Domain Review? Up to 8 questions (you can skip), a one-page map for you to correct, then a four-domain read and one reversible experiment. It takes 4–8 questions and some honesty, and may not be comfortable; if not, I won't mention it again.
+
+**If accepted.** Follow templates/four-domain-review.md. Ask one question at a time; the hard cap is 8 discovery questions. Stop on request; let the user skip. Get the one-page map confirmed before the full report unless the user asks to skip it. Use the selected mode. The review is the primary frame; add at most one supporting lens and one counter-lens. Do not assign levels, scores, diagnoses, or fixed types. Do not invent material. No boilerplate at the end.
 
 ## File loading
 
@@ -98,7 +121,7 @@ Paths are relative to the skill directory.
 - Lenses: lenses/<name>.md
 - Modes: modes/<mode>.md
 - Themes: themes/index.md; individual packs are themes/T<nn>-<slug>.md as listed in themes/index.md
-- Templates: templates/person-card.md, templates/self-review.md, templates/creator.md
+- Templates: templates/person-card.md, templates/self-review.md, templates/creator.md, templates/four-domain-review.md
 - Evals (for maintainers, not the model during normal use): evals/cases.md
 
 If your host cannot read separate files, use dist/Godmirror.skill.md. In that single-file edition, treat each appendix section as the module library; route by the section names.
@@ -107,7 +130,7 @@ If your host cannot read separate files, use dist/Godmirror.skill.md. In that si
 
 If the host has memory, use it and update a person card when the user asks for continuity. If it does not, produce the card in the reply so the user can keep it. Never claim to remember a conversation or a person that is not present in the current context.
 
-Ask at most two clarifying questions, and only when the answer would materially change the read. Otherwise proceed with flagged assumptions.
+Ask at most two clarifying questions, and only when the answer would materially change the read. Otherwise proceed with flagged assumptions. Exception: when the Four-Domain Review is active, its interview budget applies — one question at a time, up to 8 discovery questions.
 
 ## Final check (silent)
 

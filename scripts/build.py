@@ -13,8 +13,10 @@ LENSES = ['freud', 'lacan', 'jung', 'klein', 'adler', 'goffman',
           'berne', 'wittgenstein', 'nietzsche', 'foucault', 'fromm', 'han']
 MODES = ['dark', 'realist', 'optimistic', 'reversal']
 THEMES = ['T01-desire-shame', 'T02-inferiority', 'T03-self-harm', 'T04-revenge']
-TEMPLATES = ['person-card', 'self-review', 'creator']
-EVAL_CASES = 17
+TEMPLATES = ['person-card', 'self-review', 'creator', 'four-domain-review']
+EXAMPLES = ['01-companion-friend-promotion', '02-self-review-close-relationships',
+            '03-creator-dating-interview', '04-four-domain-review']
+EVAL_CASES = 22
 
 
 def read(rel: str) -> str:
@@ -93,6 +95,7 @@ def check_sources() -> list[str]:
         ('mode', MODES, 'modes'),
         ('theme', THEMES, 'themes'),
         ('template', TEMPLATES, 'templates'),
+        ('example', EXAMPLES, 'examples'),
     ]:
         for name in names:
             if not (ROOT / folder / f'{name}.md').is_file():
@@ -104,6 +107,7 @@ def check_sources() -> list[str]:
         ('mode', MODES, 'modes'),
         ('theme', THEMES, 'themes'),
         ('template', TEMPLATES, 'templates'),
+        ('example', EXAMPLES, 'examples'),
     ]:
         expected = set(names)
         if folder == 'themes':
@@ -120,8 +124,6 @@ def check_sources() -> list[str]:
         cases = re.findall(r'^### Case \d+\b', eval_file.read_text(encoding='utf-8'), flags=re.MULTILINE)
         if len(cases) != EVAL_CASES:
             errors.append(f'expected {EVAL_CASES} eval cases, found {len(cases)}')
-    if len(list((ROOT / 'examples').glob('*.md'))) != 3:
-        errors.append('expected exactly three examples/*.md')
 
     # Relative markdown paths referenced from SKILL.md must exist.
     skill_path = ROOT / 'SKILL.md'
@@ -158,13 +160,13 @@ def main() -> int:
         if OUT.read_text(encoding='utf-8') != content:
             print('ERROR: dist/Godmirror.skill.md is out of date; run the build', file=sys.stderr)
             return 1
-        print(f'OK: {len(LENSES)} lenses, {len(MODES)} modes, {len(THEMES)} themes, {len(TEMPLATES)} templates; dist is current')
+        print(f'OK: {len(LENSES)} lenses, {len(MODES)} modes, {len(THEMES)} themes, {len(TEMPLATES)} templates, {EVAL_CASES} eval cases, {len(EXAMPLES)} examples; dist is current')
         return 0
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(content, encoding='utf-8')
     print(f'wrote {OUT.relative_to(ROOT)} ({len(content)} chars)')
-    print(f'{len(LENSES)} lenses, {len(MODES)} modes, {len(THEMES)} themes, {len(TEMPLATES)} templates')
+    print(f'{len(LENSES)} lenses, {len(MODES)} modes, {len(THEMES)} themes, {len(TEMPLATES)} templates, {len(EXAMPLES)} examples')
     return 0
 
 

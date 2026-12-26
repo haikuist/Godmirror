@@ -2,11 +2,26 @@
 
 All notable changes to this project are documented here. Format follows Keep a Changelog; versioning follows SemVer.
 
-## [Unreleased]
+## [0.1.1] — 2026-12-26
+
+### Added
+
+- Four-Domain Review: an opt-in, single-session self-review across Mind, Body, Relationships & Meaning, and Vocation (templates/four-domain-review.md).
+- SKILL.md routing for explicit Four-Domain requests, a one-time post-answer offer, a hard cap of 8 discovery questions, and the clarifying-question exception.
+- 5 Four-Domain Review eval cases (18–22) and process checks.
+- examples/04-four-domain-review.md.
 
 ### Changed
 
-- Renamed from read-people to Godmirror （魔镜）; old GitHub URL redirects.
+- Renamed from read-people to Godmirror; old GitHub URL redirects.
+- Updated README, ROADMAP, CONTRIBUTING, and build counts: 4 templates, 22 eval cases, 4 examples.
+- SKILL.md routes to templates/four-domain-review.md; the self-review template links to the opt-in protocol.
+
+### Design decisions
+
+- Four-Domain Review is a template/protocol, not a 13th lens. It is self-only and opt-in.
+- The interview skeleton is adapted from HUMAN 3.0; the raw source file is not vendored. Levels, scores, fixed types, and generic disclaimer sections are not part of the protocol.
+- No platform-moderation layer; the host model and platform decide what they serve.
 
 ## [0.1.0] — 2026-12-26
 
@@ -23,7 +38,7 @@ All notable changes to this project are documented here. Format follows Keep a C
 
 ### Design decisions
 
-- No moderation layer, no platform branches, no "safe edition" fallback. The skill stays runtime-agnostic.
+- No platform-moderation layer, no platform branches, no "safe edition" fallback. The skill stays runtime-agnostic.
 - Core protocol and all modules are in English; only the READMEs are bilingual.
 - Theme packs load only when relevant and may use the user's explicit vocabulary.
 - Modes are user-selected and never auto-balanced.

@@ -1,18 +1,22 @@
 # Roadmap
 
-## v0.1.0 — current release
+## v0.1.1 — current release
 
 - 12 core lenses: Freud, Lacan, Jung, Klein, Adler, Goffman, Berne, Wittgenstein, Nietzsche, Foucault, Fromm, Han.
 - 4 modes: dark, realist, optimistic, reversal.
 - 4 on-demand theme packs: Desire & Shame, Inferiority, Self-Harm, Revenge.
-- 3 templates: person card, self-review, creator.
-- 17 eval cases, 3 before/after examples, single-file build.
+- 4 templates: person card, self-review, creator, Four-Domain Review.
+- Four-Domain Review: opt-in self-review across Mind, Body, Relationships & Meaning, and Vocation; one question at a time, hard cap 8; a one-page map; one reversible experiment; no levels, scores, diagnoses, or fixed types.
+- 22 eval cases, 4 before/after examples, single-file build.
 - MIT license, English core, bilingual README.
+- Renamed from read-people to Godmirror; old URLs redirect.
 
 ## v0.1.x — maintenance
 
 - Tighten examples and eval failure notes.
 - Fix route mismatches between SKILL.md and the file tree.
+- Tighten the Four-Domain invitation threshold after real use; do not lower it to drive engagement.
+- Add one real Four-Domain before/after if a user supplies one.
 - Accept community examples that show a real change in the read, not just a clever line.
 
 ## v0.2.0 — depth

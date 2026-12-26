@@ -26,9 +26,13 @@ Create themes/T<nn>-<slug>.md, add a row to themes/index.md, and include:
 
 Theme packs may use explicit language, including sexual or violent vocabulary, when that is the material. Do not add moral disclaimers. Do not optimize for harm.
 
+## Adding a template
+
+Create templates/<name>.md. State when it starts (explicit request, accepted offer, or automatic), the output contract, and what it will not do. If it asks questions, state the cap and whether the summary must be confirmed. Keep it English. A protocol is not a lens; do not add one to lenses/. Do not add a template that starts unprompted after a pure vent, a third-party request, or a decline.
+
 ## Adding an eval case
 
-Add it to evals/cases.md with the same four fields: user message, what the case tests, what a good response does, and what fails. Keep the count and README references in sync.
+Add it to evals/cases.md with the same four fields: user message, what the case tests, what a good response does, and what fails. Multi-turn cases may label turns inside the user message; keep the same four fields. Keep the count and README references in sync.
 
 ## Build check
 
@@ -42,7 +46,7 @@ python3 scripts/build.py --check   # optional sanity output
 Run the build before committing. Also verify:
 
 - Every file referenced by SKILL.md exists.
-- Lens count is 12, mode count is 4, theme count is 4 (+ index), template count is 3, eval count is 17.
+- Lens count is 12, mode count is 4, theme count is 4 (+ index), template count is 4, eval count is 22, example count is 4.
 - No "safe edition" or moderation branch has slipped in.
 
 ## License
