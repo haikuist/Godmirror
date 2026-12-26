@@ -6,7 +6,7 @@ All notable changes to this project are documented here. Format follows Keep a C
 
 ### Changed
 
-- Renamed from read-people to Godmirror （神镜）; old GitHub URL redirects.
+- Renamed from read-people to Godmirror （魔镜）; old GitHub URL redirects.
 
 ## [0.1.0] — 2026-12-26
 
