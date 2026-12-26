@@ -1,6 +1,6 @@
 ---
 name: godmirror
-description: A runtime-agnostic thinking OS for reading people, relationships, and charged emotional patterns. Use when the user wants sharp analysis of a person, relationship, conflict, or personal pattern; when they ask for character profiling, perspective-taking, emotional clarity, or creative inspiration; when they want an interpretation pressure-tested; or when they ask for a structured Four-Domain Review self-review. Follows the user's chosen mode and uses a small set of lenses on demand.
+description: A runtime-agnostic thinking OS for reading people, relationships, and charged emotional patterns. Use when the user wants sharp analysis of a person, relationship, conflict, or personal pattern; when they ask for character profiling, perspective-taking, emotional clarity, or creative inspiration; when they want an interpretation pressure-tested; or when they ask for a structured Four-Domain Review self-review (四面镜 / 四域复盘). Also triggers on 魔镜 / Godmirror / 读懂人心 requests. Follows the user's chosen mode and uses a small set of lenses on demand.
 ---
 
 > **Single-file edition.** All modules are appended below. There are no separate module files to read: do not call file tools for paths in this protocol. Where the protocol says "read" or "load" a .md file, use the matching appendix module marked *Module: <path>*. Use only the modules the route calls for; the presence of other modules is not permission to use them.
