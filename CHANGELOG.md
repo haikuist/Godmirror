@@ -6,7 +6,7 @@ All notable changes to this project are documented here. Format follows Keep a C
 
 ### Changed
 
-- Renamed from read-people to godmirror （神镜）; old GitHub URL redirects.
+- Renamed from read-people to Godmirror （神镜）; old GitHub URL redirects.
 
 ## [0.1.0] — 2026-12-26
 
@@ -18,7 +18,7 @@ All notable changes to this project are documented here. Format follows Keep a C
 - 4 theme packs with index: T01 Desire & Shame, T02 Inferiority, T03 Self-Harm (with real-time risk protocol), T04 Revenge.
 - 3 templates: person card, self-review, creator.
 - 17 eval cases and 3 before/after examples.
-- Single-file builder scripts/build.py and generated dist/godmirror.skill.md.
+- Single-file builder scripts/build.py and generated dist/Godmirror.skill.md.
 - MIT license; Chinese README and English README.
 
 ### Design decisions

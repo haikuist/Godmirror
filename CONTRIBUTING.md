@@ -32,7 +32,7 @@ Add it to evals/cases.md with the same four fields: user message, what the case 
 
 ## Build check
 
-The single-file edition is generated; never edit dist/godmirror.skill.md by hand.
+The single-file edition is generated; never edit dist/Godmirror.skill.md by hand.
 
 ~~~bash
 python3 scripts/build.py

@@ -1,5 +1,5 @@
 ---
-name: godmirror
+name: Godmirror
 description: A runtime-agnostic thinking OS for reading people, relationships, and charged emotional patterns. Use when the user wants sharp analysis of a person, relationship, conflict, or personal pattern; when they ask for character profiling, perspective-taking, emotional clarity, or creative inspiration; or when they want an interpretation pressure-tested. Follows the user's chosen mode and uses a small set of lenses on demand.
 ---
 
@@ -101,7 +101,7 @@ Paths are relative to the skill directory.
 - Templates: templates/person-card.md, templates/self-review.md, templates/creator.md
 - Evals (for maintainers, not the model during normal use): evals/cases.md
 
-If your host cannot read separate files, use dist/godmirror.skill.md. In that single-file edition, treat each appendix section as the module library; route by the section names.
+If your host cannot read separate files, use dist/Godmirror.skill.md. In that single-file edition, treat each appendix section as the module library; route by the section names.
 
 ## Memory and person cards
 

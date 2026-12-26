@@ -24,15 +24,15 @@ Most LLM answers to a vent, a boast, a breakup, or a family fight either drown y
 Copy the whole directory into your host's skills directory. For DSH:
 
 ~~~text
-$DSH_HOME/skills/godmirror/
-# defaults to ~/.dsh/skills/godmirror/
+$DSH_HOME/skills/Godmirror/
+# defaults to ~/.dsh/skills/Godmirror/
 ~~~
 
 Any agent that loads SKILL.md conventions can use **SKILL.md** directly; it reads **lenses/**, **modes/**, and **themes/** on demand.
 
 ### Single-file edition
 
-If the host cannot read multiple files, use **dist/godmirror.skill.md**. It is generated from the same source and contains every lens, mode, theme pack, and template.
+If the host cannot read multiple files, use **dist/Godmirror.skill.md**. It is generated from the same source and contains every lens, mode, theme pack, and template.
 
 ### Try a prompt
 
@@ -56,7 +56,7 @@ Full before/after examples are in **examples/**.
 ## Repository layout
 
 ~~~text
-godmirror/
+Godmirror/
 ├─ SKILL.md                 core protocol (English)
 ├─ README.md                Chinese README
 ├─ README.en.md             English README
@@ -71,7 +71,7 @@ godmirror/
 ├─ evals/                   17 test cases
 ├─ examples/                3 before/after examples
 ├─ scripts/build.py         single-file build
-└─ dist/godmirror.skill.md
+└─ dist/Godmirror.skill.md
 ~~~
 
 ## Core lenses
