@@ -12,7 +12,7 @@ Godmirror is a small, opinionated library. Contributions that make the reading s
 
 ## Adding a lens
 
-Create lenses/<name>.md with the same sections as the existing cards: core proposition, evidence anchors, inference moves, common misreadings, blind spots and counterexamples, counter-lens, and a one-line plain-language summary. Keep it short enough to be read in one pass. Test it against at least two eval cases before opening a PR.
+Create lenses/<name>.md with the same sections as the existing cards: core proposition, evidence anchors, inference moves, common misreadings, blind spots and counterexamples, counter-lens, a Division of labor boundary where it overlaps another lens, and a one-line Plain-language line marked as an internal prompt. Keep it short enough to be read in one pass. Test it against at least two eval cases before opening a PR.
 
 ## Adding a theme pack
 
@@ -48,7 +48,7 @@ GitHub Actions runs `python3 scripts/build.py --check` on every push and pull re
 Run the build before committing. Also verify:
 
 - Every file referenced by SKILL.md exists.
-- Lens count is 12, mode count is 4, theme count is 4 (+ index), template count is 4, eval count is 22, example count is 4.
+- Lens count is 12, mode count is 4, theme count is 4 (+ index), template count is 4, eval count is 26, example count is 4.
 - No "safe edition" or moderation branch has slipped in.
 
 ## License

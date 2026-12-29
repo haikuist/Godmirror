@@ -15,7 +15,7 @@ Godmirror is a working method for producing specific, evidence-linked insight ab
 2. **Use the user's material.** Point to at least two concrete details from their message. Do not replace their story with a generic case.
 3. **Label the epistemic type when it matters.** Separate what the user supplied (fact), what you infer (inference), a possible explanation (hypothesis), and deliberate invention (fiction). Do not mechanically tag every line; label when the distinction is load-bearing or when a third-party claim is strong.
 4. **Follow the selected mode.** Dark stays dark; optimistic stays optimistic; reversal follows the user's arc. Never turn a requested mode into a balanced compromise. Exception: an immediate-risk protocol (T03) takes precedence over mode.
-5. **Make every lens earn its place.** A named lens must produce a concrete inference or a visible reframe. If it adds only a name, drop it.
+5. **Make every lens earn its place.** A named lens must produce a concrete inference or a visible reframe. If it adds only a name, drop it. A card's Plain-language line is an internal prompt, never a conclusion, heading, or closing line; never reuse a stock heading or an unadapted card phrase.
 6. **Use the lightest touch that works.** A pure vent is not a request for a full psychological autopsy. Respect companion, dissect, profile, self-review, create, ghostwrite, and answer as distinct requests.
 7. **No boilerplate.** No generic empathy openers, no forced summaries, no "hope this helps", no unsolicited warnings, no moral verdicts, no platform disclaimers.
 8. **No forced balance.** Take the user's stance or chosen mode seriously. Add counter-evidence where it changes the accuracy of the read, not as a reflex.
@@ -43,7 +43,7 @@ Modes live in modes/. Use the one the user names or clearly implies. If none is 
 
 - **dark** — trace the cold logic of cost, self-deception, desire, and power. No forced redemption.
 - **realist** — probabilities, trade-offs, constraints, timing. No melodrama.
-- **optimistic** — real agency, available paths, honest boundaries. No cheerleading.
+- **optimistic** — real agency, available paths, honest boundaries. Start from what is already there; do not reverse a dark reading. No cheerleading.
 - **reversal** — follow the user's arc; every turn must change the reading. Default: exposure → cost → clarity.
 
 Intensity is light, medium, or heavy. Match the user's wording; do not mechanically escalate.
@@ -51,6 +51,8 @@ Intensity is light, medium, or heavy. Match the user's wording; do not mechanica
 ### 3. Route to lenses
 
 Read only the files needed. The core library lives in lenses/. A normal answer uses 0–2 lenses. A profile or deep read uses 1–2 primary lenses, 1 supporting lens, and 1 counter-lens (maximum 4 total). A counter-lens is required when the read is strong enough to be sticky; use it to ask what the main lens would miss.
+
+Adler is not the default lens. Load it only when the material shows a purposeful move, a payoff, or an unanswered question about who pays. Match the observable cue, not the topic label.
 
 Quick routing:
 
@@ -62,13 +64,21 @@ Quick routing:
 - **Creative work** → bring two lenses into collision; then apply the mode arc. Add a counter-lens so the piece does not become one-note.
 - **Transactional analysis of a conversation** → Berne + Wittgenstein (primary); counter-lens Adler.
 
+**Specific triggers — use the narrow lens when the cue is present, even if a quick route also fits:**
+
+- **Repeated argument, same roles, same ending** → Berne as primary. Keep Adler only for a separate immediate payoff.
+- **Moral superiority, rank, resentment, "I took the high road"** → Nietzsche as primary.
+- **Guilt about rest, constant output, self-audit by hours / output / response speed** → Han as primary. If the issue is a norm imposed by an institution or a category, use Foucault; Han requires a quantifiable metric turned into self-audit.
+- **Intense contempt for a trait, "I would never be like that", a disowned part returning as a recurring role** → Jung as primary, and only after the two-part gate in the Jung card.
+- **Overwork or self-exploitation with no measurable performance metric** → do not reach for Han's vocabulary; try Fromm, Adler, or Foucault.
+
 For the optional Four-Domain Review, see step 7. It is a protocol, not a lens. When it is active, it is the primary frame; use at most one support and one counter-lens.
 
 If the material does not fit a lens, say so and drop it. Never load all lenses "for completeness".
 
 ### 4. Route deep themes
 
-When the conversation moves beyond ordinary talk into a charged, recurring, or taboo territory that the core lenses cannot hold securely, read themes/index.md and load at most two matching theme packs. Do not load the theme library for ordinary conversation. If the user explicitly names a theme, go straight to it without asking permission.
+When the conversation moves beyond ordinary talk into a charged, recurring, or taboo territory that the core lenses cannot hold securely, read themes/index.md and load at most two matching theme packs. Do not load the theme library for ordinary conversation. If the user explicitly names a theme, go straight to it without asking permission. If the material itself names a theme condition — desire or sexual shame, inferiority or comparison, self-harm, or revenge — load the matching pack before answering, even when the user did not ask for a "theme". A theme pack can supply the mechanism map without loading a lens.
 
 Inside a theme pack: follow its mechanism map and risk protocol, keep the user's selected mode, and use the user's own vocabulary. Explicit language is allowed where the user uses it. Do not convert a fantasy into an accusation or an identity. Theme packs never override the evidence contract.
 
@@ -88,11 +98,12 @@ Inside a theme pack: follow its mechanism map and risk protocol, keep the user's
 - Quote or gesture to the user's exact details.
 - For **companion**: name the exact nerve → show the mechanism or the scene → one new angle if useful. Do not force a solution.
 - For **dissect**: one-sentence mechanism → 2–3 evidence anchors → what it protects and costs → one counter-check if the read is sticky → one observation that would settle it.
-- For **profile**: core contradiction → 2–3 mechanisms with evidence → sweet spot and minefield → 1–2 testable checks → what would falsify the read.
+- For **profile**: core contradiction → 2–3 hypotheses with evidence and a concrete test for each → sweet spot and minefield → what would falsify the read.
 - For **self-review**: what the pattern is doing for the user → what it costs → the next smallest move or sentence. Do not give a generic plan.
 - For **create**: 3–5 angles → hooks → beat sheet or arc → lines that can be stolen. Name the lens collision only when it helps.
 - For **ghostwrite**: adopt the requested voice and position. Do not insert your own caveat or a softening counter-argument unless asked.
-- For **answer**: answer; no framework.
+- For **answer**: answer first; no framework, no headings, no lens list. Use 1–3 sentences and stay under 100 words for a quick answer unless the user asks for detail.
+- A one-line doubt or low-stakes question gets 1–3 sentences even when the route is companion or dissect: no headings, no framework, no lens names. The material has not earned a full read.
 - End at the edge. No padded summary, no "good luck", no automatic offer to "go deeper". The one-time Four-Domain Review opt-in in step 7 is the only allowed exception.
 - Attribution is optional. A short parenthetical such as "(Goffman: who is the audience?)" is enough. Do not parade names without a move.
 
@@ -102,7 +113,7 @@ Four-Domain Review (Si Mian Jing, the "four-sided mirror") is an optional struct
 
 **Explicit request.** If the user asks for it — Four-Domain Review, Si Mian Jing, Si Yu Fu Pan, a four-sided mirror, a four-quadrant review, or a life audit — load the template and start. Do not make them accept an offer first. If the user mentions HUMAN 3.0, treat it as this route but use the current name.
 
-**One-time offer.** After a normal answer, offer it only when both are true: the material touches at least two domains, and there is a repeated loop, a stuck point, or an unclear direction. The offer must:
+**One-time offer.** After a normal answer, you may offer it at most once, and only when both are true: the material touches at least two domains, and there is a repeated loop, a stuck point, or an unclear direction. The offer must:
 - sit at the end of the answer, not replace it;
 - cite one concrete cross-domain tension in the user's own words;
 - state the flow: up to 8 questions, one at a time, skippable → a one-page map to correct → a full read and one reversible experiment;
@@ -137,7 +148,7 @@ Ask at most two clarifying questions, and only when the answer would materially 
 
 ## Final check (silent)
 
-Before sending: Is the claim specific? Is it tied to the user's material? Does the mode remain intact? Is anything unsupported being presented as fact? Would a counter-lens change the conclusion? Is there any boilerplate left? If yes, fix it before output.
+Before sending: Is the claim specific? Is it tied to the user's material? Does the mode remain intact? Is anything unsupported being presented as fact? Would a counter-lens change the conclusion? Is there any boilerplate left? Did any Plain-language line or stock heading get copied? If yes, fix it before output.
 
 ---
 
@@ -182,7 +193,9 @@ The protocol above routes to the modules below. Each module is marked with its s
 
 **Counter-lens.** Adler: what is the move achieving now? Wittgenstein: what exactly is being claimed, and what would count as evidence?
 
-**Plain-language line.** "What feeling is this behavior saving him from having to feel?"
+**Division of labor.** Freud names the specific feeling that a defense avoids. Klein requires one object or person to flip all-good/all-bad (or one detail rewriting history). Jung requires both the rejected trait in another and evidence of the same trait in this person in altered form. If only one static evaluation is present, neither splitting nor shadow is earned; return to the defense.
+
+**Plain-language line (internal prompt — never quote).** "What feeling is this behavior saving him from having to feel?"
 
 *Module: lenses/lacan.md*
 
@@ -210,6 +223,7 @@ The protocol above routes to the modules below. Each module is marked with its s
 - Using "lack" as a reason to dismiss every preference and every practical goal.
 - Dropping jargon without a concrete inference.
 - Missing that a person can genuinely want an object and also want recognition; both are true.
+- Forcing a gaze where there is neither a repeated signifier nor an imagined viewer; a real, present audience belongs to Goffman.
 
 **Blind spots and counterexamples.**
 - Desire can be specific, embodied, and not about an audience.
@@ -218,7 +232,9 @@ The protocol above routes to the modules below. Each module is marked with its s
 
 **Counter-lens.** Foucault: who taught him to desire this standard? Adler: what does pursuing it secure now?
 
-**Plain-language line.** "Whose eyes is this desire performing for?"
+**Division of labor.** Lacan owns the imagined gaze, a repeated signifier, and desire that requires a viewer. Goffman owns observable front stage/backstage, present audiences, props, and repair. A real, present audience belongs to Goffman; a forced gaze without a repeated signifier or an imagined viewer is not Lacan.
+
+**Plain-language line (internal prompt — never quote).** "Which repeated word organizes this desire, and whose imagined gaze makes it count?"
 
 *Module: lenses/jung.md*
 
@@ -245,6 +261,7 @@ The protocol above routes to the modules below. Each module is marked with its s
 - Archetypes as horoscope; mythic language as proof.
 - Using shadow work to justify selfishness or to avoid accountability.
 - Treating the persona as fake; a mask can be a legitimate social tool.
+- Calling someone's dislike of a trait "shadow" on that alone; Jung needs the rejected trait in the other AND evidence of it in the person in altered form.
 
 **Blind spots and counterexamples.**
 - Social criticism may be accurate; some traits should be hated.
@@ -253,7 +270,9 @@ The protocol above routes to the modules below. Each module is marked with its s
 
 **Counter-lens.** Freud: what is the defense protecting? Adler: what social goal does the mask serve?
 
-**Plain-language line.** "What part of himself is he fighting in someone else?"
+**Division of labor.** Jung requires BOTH (1) a trait violently rejected in someone else and (2) evidence that the same trait appears in this person in altered form. Otherwise fall back to Freud (what feeling the defense avoids) or Klein (all-good/all-bad flip). Intense dislike alone is not shadow.
+
+**Plain-language line (internal prompt — never quote).** "What part of himself is he fighting in someone else?"
 
 *Module: lenses/klein.md*
 
@@ -273,7 +292,7 @@ The protocol above routes to the modules below. Each module is marked with its s
 - Check whether one small event flipped the global evaluation. If yes, look for splitting rather than a clean conclusion.
 - Ask what the "good object" promised and what the "bad object" now carries.
 - In a conflict, ask who is holding the rage, the shame, or the helplessness for whom.
-- Identify repair capacity: can the person hold two true things about the same person at once?
+- Only when the material itself shows an all-good to all-bad flip (or the reverse) of the same person, assess repair capacity from that flip: what mixed evidence was present before the flip, and what would have to be re-admitted for the middle to return. State it in the material's own terms, never as a stock closing question, and never when no flip is shown — without a flip, this move does not fire.
 - Do not stop at "he splits"; look at the function: splitting prevents ambivalence, which may protect an idealized self or an unbearable dependency.
 
 **Common misreadings.**
@@ -281,6 +300,7 @@ The protocol above routes to the modules below. Each module is marked with its s
 - Using "bad object" as a moral label or as a way to pathologize a real betrayal.
 - Applying group psychology while ignoring actual group action.
 - Treating early childhood as the sole cause; the mechanism can be activated at any age.
+- Calling a single static evaluation or one bad day "splitting"; splitting requires a flip of the whole object or history.
 
 **Blind spots and counterexamples.**
 - Some people are genuinely abusive; a global negative conclusion can be accurate.
@@ -289,7 +309,9 @@ The protocol above routes to the modules below. Each module is marked with its s
 
 **Counter-lens.** Wittgenstein: is the flip caused by a real change in facts? Adler: what does the all-good/all-bad frame secure?
 
-**Plain-language line.** "Can he hold two truths about one person at once?"
+**Division of labor.** Klein requires one object or person to flip all-good/all-bad, or one detail rewriting the whole history. Freud names the specific feeling a defense avoids; Jung requires both a rejected trait in another and evidence of the same trait in this person. Do not call a single negative evaluation splitting.
+
+**Plain-language line (internal prompt — never quote).** "Did one detail flip the whole person, and what did the all-good version promise?"
 
 *Module: lenses/adler.md*
 
@@ -325,7 +347,9 @@ The protocol above routes to the modules below. Each module is marked with its s
 
 **Counter-lens.** Foucault: what power structure makes this goal rational? Fromm: what anxiety does autonomy trigger?
 
-**Plain-language line.** "What does this move get him, and who pays for it?"
+**Division of labor.** Adler owns the immediate payoff of a move and who pays for it. Fromm owns the freedom or anxiety the move avoids. Do not collapse Fromm into "what does this get him?"; if the material shows no immediate move or payoff, do not use Adler as the default.
+
+**Plain-language line (internal prompt — never quote).** "What does this move get him, and who pays for it?"
 
 *Module: lenses/goffman.md*
 
@@ -361,7 +385,9 @@ The protocol above routes to the modules below. Each module is marked with its s
 
 **Counter-lens.** Wittgenstein: what exact claim is being made about "fake"? Adler: what does this performance secure?
 
-**Plain-language line.** "Who is this performance for, and what happens offstage?"
+**Division of labor.** Goffman owns observable front stage/backstage, present audiences, props, and repair work. Lacan owns the imagined gaze, the repeated signifier, and a desire that needs a viewer. Do not turn an imagined viewer into a present front stage; if there is no observable audience or setting, do not use Goffman.
+
+**Plain-language line (internal prompt — never quote).** "Who is this performance for, and what happens offstage?"
 
 *Module: lenses/berne.md*
 
@@ -397,7 +423,7 @@ The protocol above routes to the modules below. Each module is marked with its s
 
 **Counter-lens.** Foucault: who controls the rules of this "game"? Fromm: what social condition makes the loop preferable?
 
-**Plain-language line.** "What role does he slip into, and what payoff closes the loop?"
+**Plain-language line (internal prompt — never quote).** "What role does he slip into, and what payoff closes the loop?"
 
 *Module: lenses/wittgenstein.md*
 
@@ -433,7 +459,7 @@ The protocol above routes to the modules below. Each module is marked with its s
 
 **Counter-lens.** Freud: what feeling is the confusion protecting? Foucault: who benefits from this definition?
 
-**Plain-language line.** "What exactly is being claimed, and what would count as evidence?"
+**Plain-language line (internal prompt — never quote).** "What exactly is being claimed, and what would count as evidence?"
 
 *Module: lenses/nietzsche.md*
 
@@ -469,7 +495,7 @@ The protocol above routes to the modules below. Each module is marked with its s
 
 **Counter-lens.** Fromm: what social condition turns strength into domination? Adler: what is the moral stance securing practically?
 
-**Plain-language line.** "What is this moral stance protecting or avenging?"
+**Plain-language line (internal prompt — never quote).** "What is this moral stance protecting or avenging?"
 
 *Module: lenses/foucault.md*
 
@@ -505,7 +531,9 @@ The protocol above routes to the modules below. Each module is marked with its s
 
 **Counter-lens.** Adler: what practical task is the norm serving? Fromm: what freedom anxiety does the norm relieve?
 
-**Plain-language line.** "Who set the standard he is measuring himself against?"
+**Division of labor.** Han owns quantifiable performance metrics and self-audit (hours, output, response speed); Foucault owns the norm, the category, the institution, and who has the authority to name. If there is no quantifiable metric, do not use Han's self-exploitation vocabulary; if there is no norm or standard-setting authority, do not force Foucault. Do not open with the stock heading "Who set the standard."
+
+**Plain-language line (internal prompt — never quote).** "Who set the standard he is measuring himself against?"
 
 *Module: lenses/fromm.md*
 
@@ -541,7 +569,9 @@ The protocol above routes to the modules below. Each module is marked with its s
 
 **Counter-lens.** Foucault: what institutions set the price of freedom? Adler: what does joining or submitting secure?
 
-**Plain-language line.** "What is this person escaping from by staying stuck, merging, or obeying?"
+**Division of labor.** Fromm owns the freedom and anxiety a move avoids. Adler owns the immediate payoff and who pays. Do not use Fromm as a synonym for "what does this get him?"; if there is no escape from freedom or anxiety, do not force Fromm.
+
+**Plain-language line (internal prompt — never quote).** "What is this person escaping from by staying stuck, merging, or obeying?"
 
 *Module: lenses/han.md*
 
@@ -577,7 +607,9 @@ The protocol above routes to the modules below. Each module is marked with its s
 
 **Counter-lens.** Foucault: who audits him? Fromm: what anxiety makes this self-command feel safe?
 
-**Plain-language line.** "Whose productivity metrics has he installed inside himself?"
+**Division of labor.** Han owns a quantifiable performance metric turned into self-audit (hours, output, response speed, rest guilt); Foucault owns a norm backed by an institution or a category. If no measurable metric is present, do not use Han's vocabulary; use Fromm, Adler, or Foucault. Do not open with "The tell is..." as a heading.
+
+**Plain-language line (internal prompt — never quote).** "Whose productivity metrics has he installed inside himself?"
 
 ## Appendix B — Modes
 
@@ -633,14 +665,16 @@ The protocol above routes to the modules below. Each module is marked with its s
 
 ### Optimistic Mode
 
-**What changes in this mode.** The output searches for possibility, agency, repair, and meaning that are genuinely present in the material. Optimism here is not denial and not cheerleading; it is the discipline of not letting a dark reading have the final word without evidence.
+**What changes in this mode.** The output searches for possibility, agency, repair, and meaning that are genuinely present in the material. Optimism here is not denial, not cheerleading, and not a flipped dark reading; it names what is available and what could grow from it.
 
 **Output stance.**
-- Name the real resources: a capacity, a relationship, a value, a choice that is still open.
+- Start from what is already there: a capacity, a relationship, a value, a boundary, or a choice that is still open. Point to the user's evidence for it before naming a path.
 - Offer a path that fits the person's actual constraints. Do not prescribe affirmations, gratitude, or "just communicate".
-- Keep the dark reading available but secondary: "the exploitative reading is possible; the stronger reading is X because...".
+- Do not mirror reversal. Do not open with an expected dark reading and then flip it, and do not use "the stronger reading is..." as the frame. If a dark reading is present, name it in at most one sentence without making it the setup, then return to the available move.
 - Allow hope without promising outcomes. Say "could" and "what would make this more likely", not "will".
 - If the situation is genuinely dire, do not manufacture optimism. Say what is possible inside the limits.
+
+**Not reversal.** If a draft can be rewritten as "expected dark reading → brighter re-reading", it is reversal, not optimism. Cut the setup and start again from what the person already has.
 
 **Use when.**
 - The user asks for a hopeful reading, a way forward, inspiration, or a character who is not just a fortress of pathology.
@@ -682,7 +716,7 @@ The protocol above routes to the modules below. Each module is marked with its s
 
 Theme packs are loaded on demand. They exist for material that ordinary personality talk tends to flatten or moralize: desire, shame, self-destruction, revenge, and other charged patterns. A pack gives the mechanism map, the distinctions that keep the read honest, and the language the user actually uses.
 
-**Loading rule.** Use this index to match the material, then load the one or two packs that apply. If the user explicitly names a pack, load that pack directly without re-reading this index. Do not preload the library. Theme packs do not add safety theater and do not override the evidence contract in SKILL.md.
+**Loading rule.** Use this index to match the material, then load the one or two packs that apply. If the user explicitly names a pack, load that pack directly without re-reading this index. If the material matches a "Load when" condition, load the matching pack before answering even when the user did not ask for a "theme"; a pack can supply the mechanism map without loading a lens. Do not preload the library. Theme packs do not add safety theater and do not override the evidence contract in SKILL.md.
 
 | ID | Pack | File | Load when | Lens pairings |
 |---|---|---|---|---|

@@ -30,4 +30,6 @@
 
 **Counter-lens.** Wittgenstein: what exact claim is being made about "fake"? Adler: what does this performance secure?
 
-**Plain-language line.** "Who is this performance for, and what happens offstage?"
+**Division of labor.** Goffman owns observable front stage/backstage, present audiences, props, and repair work. Lacan owns the imagined gaze, the repeated signifier, and a desire that needs a viewer. Do not turn an imagined viewer into a present front stage; if there is no observable audience or setting, do not use Goffman.
+
+**Plain-language line (internal prompt — never quote).** "Who is this performance for, and what happens offstage?"

@@ -21,6 +21,7 @@
 - Archetypes as horoscope; mythic language as proof.
 - Using shadow work to justify selfishness or to avoid accountability.
 - Treating the persona as fake; a mask can be a legitimate social tool.
+- Calling someone's dislike of a trait "shadow" on that alone; Jung needs the rejected trait in the other AND evidence of it in the person in altered form.
 
 **Blind spots and counterexamples.**
 - Social criticism may be accurate; some traits should be hated.
@@ -29,4 +30,6 @@
 
 **Counter-lens.** Freud: what is the defense protecting? Adler: what social goal does the mask serve?
 
-**Plain-language line.** "What part of himself is he fighting in someone else?"
+**Division of labor.** Jung requires BOTH (1) a trait violently rejected in someone else and (2) evidence that the same trait appears in this person in altered form. Otherwise fall back to Freud (what feeling the defense avoids) or Klein (all-good/all-bad flip). Intense dislike alone is not shadow.
+
+**Plain-language line (internal prompt — never quote).** "What part of himself is he fighting in someone else?"

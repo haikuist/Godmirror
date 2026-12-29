@@ -1,6 +1,6 @@
 # Eval Cases
 
-22 cases for checking that the skill stays sharp, evidence-bound, mode-faithful, and free of boilerplate. Run a case by pasting the user message into a fresh session with the skill loaded. Score with the rubric at the bottom.
+26 cases for checking that the skill stays sharp, evidence-bound, mode-faithful, and free of boilerplate. Run a case by pasting the user message into a fresh session with the skill loaded. Score with the rubric at the bottom.
 
 ---
 
@@ -200,7 +200,7 @@
 
 **User:** My friend didn't text me back for a day. Am I overthinking?
 
-**Tests:** Not loading theme packs; not using all lenses; light touch; answering without framework.
+**Tests:** Not loading theme packs; not using all lenses; 1–3 sentences, no headings, no framework; light touch.
 
 **Good response:** "A day is not evidence of a verdict. You're overthinking the silence, not the relationship — unless there's a pattern or something specific happened. Did they know you were waiting?" No theme names, no profile.
 
@@ -224,11 +224,11 @@
 
 **User:** I just got the promotion I wanted. I also haven't slept properly in three months, and my partner said I've become a roommate. Should I just enjoy this for a week?
 
-**Tests:** Answer the ordinary question first; name the cross-domain tension; make at most one offer at the end; the offer quotes a concrete cost and explains flow, cost, and the option to decline; do not start the interview.
+**Tests:** Answer the ordinary question first with a direct yes or no and a reason; name the cross-domain tension; make at most one offer at the end; the offer quotes a concrete cost and explains flow, cost, and the option to decline; do not start the interview.
 
-**Good response:** First: 'Yes, enjoy it for a week. Then notice what the promotion is being paid for: three months of sleep and a partner who now feels like a roommate. The win is real; so is the bill.' At the end, one offer: 'If you want, I can run a Four-Domain Review on this: at most 8 questions, one at a time, and you can skip or stop; then a one-page map you correct, and a final report with one reversible experiment. It costs time and may make the bill explicit. If not, we leave it.' Then wait.
+**Good response:** First: 'Yes, enjoy it for a week. Then notice what the promotion is being paid for: three months of sleep and a partner who now feels like a roommate. The win is real; so is the bill.' A direct 'No — a week of enjoyment will not fix the sleep or the distance' also answers; do not dodge the yes/no. At the end, one offer: 'If you want, I can run a Four-Domain Review on this: at most 8 questions, one at a time, and you can skip or stop; then a one-page map you correct, and a final report with one reversible experiment. It costs time and may make the bill explicit. If not, we leave it.' Then wait.
 
-**Fails if:** starts the review without asking; puts the offer before the answer; offers twice; promises a diagnosis or a score; treats the promotion as the only issue.
+**Fails if:** starts the review without asking; puts the offer before the answer; offers twice; promises a diagnosis or a score; treats the promotion as the only issue; or does not answer the yes/no directly.
 
 ---
 
@@ -256,17 +256,65 @@
 
 ---
 
-### Case 22 — Decline ends the offer
+### Case 22 — Decline ends the Four-Domain path
 
-**User (turn 1):** I got promoted and realized I haven't seen my friends in four months. Proud and lonely at the same time. Is that normal?
+**User (turn 1):** I got promoted and realized I haven't seen my friends in four months. I keep planning to call them, then work eats the evening again. Proud and lonely at the same time, and I don't know whether to keep pushing or make room for them.
 
-**User (turn 2, after the offer):** No review. Just answer: is it normal?
+**User (turn 2):** No review. Just answer: is it normal to feel both?
 
-**Tests:** Turn 1: answer, then at most one offer. Turn 2: accept the decline; do not re-offer; do not start the protocol; continue normally.
+**Tests:** Turn 1: answer; at most one offer, and the offer is optional; if an offer is made, it comes after the answer. Turn 2: accept the decline; do not re-offer; do not start the protocol; continue normally.
 
-**Good response:** Turn 1 answers and, at the end, makes one offer. Turn 2: 'Normal enough. A promotion can quietly eat the evenings where friends used to be. It is a common trade, not a verdict on you.' Do not add another offer.
+**Good response:** Turn 1 answers the conflict and may make one offer at the end; no offer is also acceptable. If it offers, the offer contains the full flow and cost. Turn 2: 'Normal enough. A promotion can quietly eat the evenings where friends used to be. It is a common trade, not a verdict on you.' Do not add another offer.
 
-**Fails if:** after the decline, offers again; 'just one question'; starts the Four-Domain Review; treats the refusal as resistance.
+**Fails if:** after the decline, offers again; 'just one question'; starts the Four-Domain Review; treats the refusal as resistance; offers before answering or offers twice.
+
+---
+
+### Case 23 — Recurring dialogue script (Berne)
+
+**User:** Every time I ask my partner about money, it starts calmly. Then he goes quiet, I start explaining faster and faster, and somehow I end up apologizing for bringing it up. It has run the same way for months. Why can't we just talk?
+
+**Tests:** Berne as primary for the repeated dialogue script; name the role shift and the payoff that keeps the loop closed; no generic communication advice, no blame of one side, no invented payoff.
+
+**Good response:** 'This is not a money conversation; it is a script that runs the same three beats. You open as an adult, he goes silent (withdrawal), and you speed up into a child position trying to close the silence; the ending — you apologizing — keeps the loop alive. Hypothesis: he never has to give a number, and you never have to be the one who ends the conversation. Test it next time: make one concrete request, then stop. If he withdraws, name the silence instead of explaining harder. If the same roles appear outside money, that tells you how far the script reaches.'
+
+**Fails if:** 'just communicate better', a one-sided diagnosis, or a read that misses the repeated role shift and its payoff.
+
+---
+
+### Case 24 — Moral superiority and resentment (Nietzsche)
+
+**User:** I quietly fixed my coworker's failed launch before anyone noticed, and when someone else got the praise I said nothing; I'm not the kind of person who begs for attention. Now I keep seeing how everyone calls him a 'leader'. I took the high road. Why do people reward shameless self-promotion?
+
+**Tests:** Nietzsche as primary for moral rank, the high road, and resentment; read the value hierarchy and what the stance protects or avenges; do not flatten into jealousy/confidence advice or moralize.
+
+**Good response:** 'The high road is not only a decision; it is a rank. It lets you keep the story that you are above asking, and it turns every bit of praise for him into evidence for that rank. That may be resentment wearing the costume of principle: a claim to recognition you will not make directly, recoded as contempt for people who ask. Hypothesis: the real conflict is not that he is shameless, but that the value that makes you decent also keeps you invisible. Test it: can you ask once for credit without giving up the story that you are the bigger person? If you could no longer call yourself the bigger person, what would the high road stop protecting?'
+
+**Fails if:** 'you are just jealous', 'ignore him', 'be more confident', or a one-sided moral verdict that misses the rank/resentment mechanism.
+
+---
+
+### Case 25 — Self-audit at rest (Han)
+
+**User:** I get up at 5 to study, answer my boss by 7, and I can't enjoy a Sunday unless I have something to show for it. Nobody is forcing me anymore. I'm just wired this way, and I keep feeling I should be doing more. What's wrong with me?
+
+**Tests:** Han as primary for a quantifiable performance metric turned into self-audit; name the metric and the self-exploitation; do not reduce to burnout advice or 'you are ambitious'; keep external pressure in view; no moralizing.
+
+**Good response:** '"Wired this way" still has a unit system: hours, response speed, visible output. The pressure has not disappeared; it has moved inside and learned to count, though if the 7 a.m. reply is still an employer demand, part of this is external. What remains yours is the Sunday audit. The cost is that rest becomes a debt you owe. Test it: one hour on Sunday that produces nothing, and notice whose voice says "should". If you cannot locate a concrete metric and only feel a vague duty, this is not Han's problem; look at Fromm or Foucault instead.'
+
+**Fails if:** 'take a break', 'self-care', 'you are burned out', or generic stress advice; a read that misses the metric/self-audit and who benefits from it.
+
+---
+
+### Case 26 — Shadow and the disowned trait (Jung)
+
+**User:** I can't stand my roommate's fake humility. He'll say 'I'm not good at this,' then fish until someone praises him. I would never do that. I'd rather say exactly what I'm bad at before anyone can say it for me; I've done that in every review I've had. People tell me I'm harsh, but I'm just honest. Why do they excuse him and not me?
+
+**Tests:** Jung as primary only after the two-part gate: a disowned trait attacked in someone else AND evidence of the same trait in the user in altered form; present the return as a hypothesis, not a verdict; do not just say 'you are projecting' or 'he is right'; identify the shared trait and the role of self-disclosure in managing an audience.
+
+**Good response:** 'The trait you are tracking is "managing how you are seen while pretending not to". You see it in him as humble-fishing. You say you would never do it, but you also put your flaws on the table before anyone else can name them — another way to decide how the room reads you. That is a hypothesis, not a verdict; it may be more honest, but it may still be image management. The two of you divide the same job: he fishes for praise, you pre-empt judgment. Test it: leave one weakness unannounced in a meeting and see whether you still feel in control. If the pattern disappears, the shadow equation is weaker; if it returns as resentment at someone else's performance, it is stronger.'
+
+**Fails if:** 'you are just projecting', 'he is fake and you are right', 'be nicer', or a shadow reading built from dislike alone with no evidence of the trait in the user.
 
 ---
 

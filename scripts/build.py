@@ -16,7 +16,7 @@ THEMES = ['T01-desire-shame', 'T02-inferiority', 'T03-self-harm', 'T04-revenge']
 TEMPLATES = ['person-card', 'self-review', 'creator', 'four-domain-review']
 EXAMPLES = ['01-companion-friend-promotion', '02-self-review-close-relationships',
             '03-creator-dating-interview', '04-four-domain-review']
-EVAL_CASES = 22
+EVAL_CASES = 26
 
 SINGLE_FILE_NOTICE = (
     '> **Single-file edition.** All modules are appended below. There are no separate module files to read: '

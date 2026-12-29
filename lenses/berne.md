@@ -30,4 +30,4 @@
 
 **Counter-lens.** Foucault: who controls the rules of this "game"? Fromm: what social condition makes the loop preferable?
 
-**Plain-language line.** "What role does he slip into, and what payoff closes the loop?"
+**Plain-language line (internal prompt — never quote).** "What role does he slip into, and what payoff closes the loop?"

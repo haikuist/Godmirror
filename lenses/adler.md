@@ -30,4 +30,6 @@
 
 **Counter-lens.** Foucault: what power structure makes this goal rational? Fromm: what anxiety does autonomy trigger?
 
-**Plain-language line.** "What does this move get him, and who pays for it?"
+**Division of labor.** Adler owns the immediate payoff of a move and who pays for it. Fromm owns the freedom or anxiety the move avoids. Do not collapse Fromm into "what does this get him?"; if the material shows no immediate move or payoff, do not use Adler as the default.
+
+**Plain-language line (internal prompt — never quote).** "What does this move get him, and who pays for it?"

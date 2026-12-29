@@ -2,6 +2,24 @@
 
 All notable changes to this project are documented here. Format follows Keep a Changelog; versioning follows SemVer.
 
+## [0.1.3] — 2026-12-29
+
+### Added
+
+- Division of labor boundaries on nine overlapping lens cards (Foucault/Han, Goffman/Lacan, Freud/Klein, Freud/Jung, Adler/Fromm), with gate notes in common misreadings.
+- Plain-language lines marked as internal prompts and never-quote; anti-echo and anti-stock-heading rules in Contract #5.
+- Explicit routing triggers for Berne, Nietzsche, Han, and Jung; an Adler-is-not-the-default guard; theme-condition loading; a 1–3 sentence quick-answer limit.
+- Four lens-trigger eval cases (23–26) covering Berne, Nietzsche, Han, and Jung.
+- Profile output now asks for 2–3 hypotheses, each with a concrete test.
+
+### Fixed
+
+- Plain-language lines no longer function as ready-made output headings; Klein and Lacan gates are explicit.
+- Klein repair-capacity move is conditional on an actual all-good/all-bad flip in the material and never a stock closing question (regression: Klein echo 5/7 → 0/7 on the 7 lens probes).
+- Optimistic mode no longer follows the expected-reading-then-flip structure of reversal; it starts from available resources.
+- Case 17 now tests short-answer discipline; Case 19 accepts a direct yes or no; Case 22's prompt is eligible for the optional Four-Domain offer and does not treat a missing offer as a failure; Case 13's theme trigger is explicit.
+- Build and docs counts updated to 26 eval cases; CHANGELOG history preserved.
+
 ## [0.1.2] — 2026-12-27
 
 ### Added

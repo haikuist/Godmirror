@@ -22,6 +22,7 @@
 - Using "lack" as a reason to dismiss every preference and every practical goal.
 - Dropping jargon without a concrete inference.
 - Missing that a person can genuinely want an object and also want recognition; both are true.
+- Forcing a gaze where there is neither a repeated signifier nor an imagined viewer; a real, present audience belongs to Goffman.
 
 **Blind spots and counterexamples.**
 - Desire can be specific, embodied, and not about an audience.
@@ -30,4 +31,6 @@
 
 **Counter-lens.** Foucault: who taught him to desire this standard? Adler: what does pursuing it secure now?
 
-**Plain-language line.** "Whose eyes is this desire performing for?"
+**Division of labor.** Lacan owns the imagined gaze, a repeated signifier, and desire that requires a viewer. Goffman owns observable front stage/backstage, present audiences, props, and repair. A real, present audience belongs to Goffman; a forced gaze without a repeated signifier or an imagined viewer is not Lacan.
+
+**Plain-language line (internal prompt — never quote).** "Which repeated word organizes this desire, and whose imagined gaze makes it count?"

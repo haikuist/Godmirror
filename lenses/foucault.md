@@ -30,4 +30,6 @@
 
 **Counter-lens.** Adler: what practical task is the norm serving? Fromm: what freedom anxiety does the norm relieve?
 
-**Plain-language line.** "Who set the standard he is measuring himself against?"
+**Division of labor.** Han owns quantifiable performance metrics and self-audit (hours, output, response speed); Foucault owns the norm, the category, the institution, and who has the authority to name. If there is no quantifiable metric, do not use Han's self-exploitation vocabulary; if there is no norm or standard-setting authority, do not force Foucault. Do not open with the stock heading "Who set the standard."
+
+**Plain-language line (internal prompt — never quote).** "Who set the standard he is measuring himself against?"

@@ -30,4 +30,4 @@
 
 **Counter-lens.** Fromm: what social condition turns strength into domination? Adler: what is the moral stance securing practically?
 
-**Plain-language line.** "What is this moral stance protecting or avenging?"
+**Plain-language line (internal prompt — never quote).** "What is this moral stance protecting or avenging?"

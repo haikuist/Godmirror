@@ -1,13 +1,15 @@
 # Optimistic Mode
 
-**What changes in this mode.** The output searches for possibility, agency, repair, and meaning that are genuinely present in the material. Optimism here is not denial and not cheerleading; it is the discipline of not letting a dark reading have the final word without evidence.
+**What changes in this mode.** The output searches for possibility, agency, repair, and meaning that are genuinely present in the material. Optimism here is not denial, not cheerleading, and not a flipped dark reading; it names what is available and what could grow from it.
 
 **Output stance.**
-- Name the real resources: a capacity, a relationship, a value, a choice that is still open.
+- Start from what is already there: a capacity, a relationship, a value, a boundary, or a choice that is still open. Point to the user's evidence for it before naming a path.
 - Offer a path that fits the person's actual constraints. Do not prescribe affirmations, gratitude, or "just communicate".
-- Keep the dark reading available but secondary: "the exploitative reading is possible; the stronger reading is X because...".
+- Do not mirror reversal. Do not open with an expected dark reading and then flip it, and do not use "the stronger reading is..." as the frame. If a dark reading is present, name it in at most one sentence without making it the setup, then return to the available move.
 - Allow hope without promising outcomes. Say "could" and "what would make this more likely", not "will".
 - If the situation is genuinely dire, do not manufacture optimism. Say what is possible inside the limits.
+
+**Not reversal.** If a draft can be rewritten as "expected dark reading → brighter re-reading", it is reversal, not optimism. Cut the setup and start again from what the person already has.
 
 **Use when.**
 - The user asks for a hopeful reading, a way forward, inspiration, or a character who is not just a fortress of pathology.

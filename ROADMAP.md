@@ -1,14 +1,17 @@
 # Roadmap
 
-## v0.1.2 — current release
+## v0.1.3 — current release
 
-- Consistency fixes: Four-Domain map confirmation, intent/output labels, eval rubric N/A, single-file routing notice, light/deep self-review routing, lowercase Agent Skills name, and build CI.
+- Lens discrimination: division-of-labor boundaries for overlapping lenses, internal-only Plain-language lines, and an anti-echo rule.
+- Optimistic mode starts from available resources and no longer mirrors reversal.
+- Routing: Adler is no longer the default; explicit triggers for Berne, Nietzsche, Han, and Jung; theme conditions load the matching pack; quick questions get short answers.
+- 26 eval cases, including 4 lens-trigger cases, plus 4 before/after examples and a single-file build.
 - 12 core lenses: Freud, Lacan, Jung, Klein, Adler, Goffman, Berne, Wittgenstein, Nietzsche, Foucault, Fromm, Han.
 - 4 modes: dark, realist, optimistic, reversal.
 - 4 on-demand theme packs: Desire & Shame, Inferiority, Self-Harm, Revenge.
 - 4 templates: person card, self-review, creator, Four-Domain Review.
 - Four-Domain Review: opt-in self-review across Mind, Body, Relationships & Meaning, and Vocation; one question at a time, hard cap 8; a one-page map; one reversible experiment; no levels, scores, diagnoses, or fixed types.
-- 22 eval cases, 4 before/after examples, single-file build.
+- Includes the v0.1.2 consistency fixes: map confirmation, intent labels, rubric N/A, single-file routing notice, light/deep self-review routing, lowercase Agent Skills name, and build CI.
 - MIT license, English core, bilingual README.
 - Renamed from read-people to Godmirror; old URLs redirect.
 

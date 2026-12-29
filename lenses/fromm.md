@@ -30,4 +30,6 @@
 
 **Counter-lens.** Foucault: what institutions set the price of freedom? Adler: what does joining or submitting secure?
 
-**Plain-language line.** "What is this person escaping from by staying stuck, merging, or obeying?"
+**Division of labor.** Fromm owns the freedom and anxiety a move avoids. Adler owns the immediate payoff and who pays. Do not use Fromm as a synonym for "what does this get him?"; if there is no escape from freedom or anxiety, do not force Fromm.
+
+**Plain-language line (internal prompt — never quote).** "What is this person escaping from by staying stuck, merging, or obeying?"

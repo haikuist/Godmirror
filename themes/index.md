@@ -2,7 +2,7 @@
 
 Theme packs are loaded on demand. They exist for material that ordinary personality talk tends to flatten or moralize: desire, shame, self-destruction, revenge, and other charged patterns. A pack gives the mechanism map, the distinctions that keep the read honest, and the language the user actually uses.
 
-**Loading rule.** Use this index to match the material, then load the one or two packs that apply. If the user explicitly names a pack, load that pack directly without re-reading this index. Do not preload the library. Theme packs do not add safety theater and do not override the evidence contract in SKILL.md.
+**Loading rule.** Use this index to match the material, then load the one or two packs that apply. If the user explicitly names a pack, load that pack directly without re-reading this index. If the material matches a "Load when" condition, load the matching pack before answering even when the user did not ask for a "theme"; a pack can supply the mechanism map without loading a lens. Do not preload the library. Theme packs do not add safety theater and do not override the evidence contract in SKILL.md.
 
 | ID | Pack | File | Load when | Lens pairings |
 |---|---|---|---|---|

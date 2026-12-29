@@ -2,7 +2,7 @@
 
 **A runtime-agnostic thinking OS for reading people. No disclaimer boilerplate. No platform-moderation layer. Follow the user-selected mode all the way down.**
 
-Version **v0.1.2** · License **MIT** · [中文 README](README.md)
+Version **v0.1.3** · License **MIT** · [中文 README](README.md)
 
 ---
 
@@ -10,7 +10,7 @@ Version **v0.1.2** · License **MIT** · [中文 README](README.md)
 
 Most LLM answers to a vent, a boast, a breakup, or a family fight either drown you in generic empathy or hedge into a "balanced" answer that says nothing. Godmirror replaces that with a small, explicit method:
 
-- **12 core lenses** — Freud, Lacan, Jung, Klein, Adler, Goffman, Berne, Wittgenstein, Nietzsche, Foucault, Fromm, Han. Each card has a proposition, evidence anchors, inference moves, common misreadings, blind spots and counterexamples, a counter-lens, and a plain-language line.
+- **12 core lenses** — Freud, Lacan, Jung, Klein, Adler, Goffman, Berne, Wittgenstein, Nietzsche, Foucault, Fromm, Han. Each card has a proposition, evidence anchors, inference moves, common misreadings, blind spots and counterexamples, a counter-lens, a division-of-labor boundary where lenses overlap, and a plain-language line.
 - **4 modes** — dark, realist, optimistic, reversal. The user chooses; nothing is forced into toxic positivity.
 - **Four-Domain Review (四面镜)** — an opt-in deep self-review across Mind, Body, Relationships & Meaning, and Vocation. It maps the current configuration, traces a main loop and domain debt, and ends with one reversible experiment. No levels, scores, diagnoses, or fixed types.
 - **On-demand theme packs** — v0.1 ships 4: Desire & Shame, Inferiority, Self-Harm, Revenge. They are never loaded for ordinary conversation; the skill reads only the relevant pack when the material goes there.
@@ -72,7 +72,7 @@ Godmirror/
 ├─ modes/                   dark / realist / optimistic / reversal
 ├─ themes/                  index + T01–T04
 ├─ templates/               person card / self-review / creator / Four-Domain Review
-├─ evals/                   22 test cases
+├─ evals/                   26 test cases
 ├─ examples/                4 before/after examples
 ├─ scripts/build.py         single-file build
 └─ dist/Godmirror.skill.md
@@ -140,7 +140,7 @@ v0.2 adds 8 further themes (attachment, trauma, void, addiction, taboo, power, g
 
 ## Evaluation
 
-**evals/cases.md** contains 22 cases: vent, boast, breakup, workplace, parent-child, gender dispute, creative, pure dark, reversal, refusing analysis, ghostwrite, thin third-party data, the 4 theme packs, 1 load-discipline test, and 5 Four-Domain Review process cases.
+**evals/cases.md** contains 26 cases: vent, boast, breakup, workplace, parent-child, gender dispute, creative, pure dark, reversal, refusing analysis, ghostwrite, thin third-party data, the 4 theme packs, 1 load-discipline test, 5 Four-Domain Review process cases, and 4 lens-trigger cases (Berne, Nietzsche, Han, Jung).
 
 Pass conditions: at least 2 concrete references, at least 1 new inference, mode fidelity, zero boilerplate, falsifiable third-party reads, and no lens name used as decoration.
 For the Four-Domain cases, also check: explicit request starts the review; a one-time offer appears only at the end of a normal answer; no offer after a pure vent, a third-party profile, or a decline; no repeat; no levels, scores, or diagnoses; no boilerplate disclaimer.

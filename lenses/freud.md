@@ -29,4 +29,6 @@
 
 **Counter-lens.** Adler: what is the move achieving now? Wittgenstein: what exactly is being claimed, and what would count as evidence?
 
-**Plain-language line.** "What feeling is this behavior saving him from having to feel?"
+**Division of labor.** Freud names the specific feeling that a defense avoids. Klein requires one object or person to flip all-good/all-bad (or one detail rewriting history). Jung requires both the rejected trait in another and evidence of the same trait in this person in altered form. If only one static evaluation is present, neither splitting nor shadow is earned; return to the defense.
+
+**Plain-language line (internal prompt — never quote).** "What feeling is this behavior saving him from having to feel?"

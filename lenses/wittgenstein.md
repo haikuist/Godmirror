@@ -30,4 +30,4 @@
 
 **Counter-lens.** Freud: what feeling is the confusion protecting? Foucault: who benefits from this definition?
 
-**Plain-language line.** "What exactly is being claimed, and what would count as evidence?"
+**Plain-language line (internal prompt — never quote).** "What exactly is being claimed, and what would count as evidence?"

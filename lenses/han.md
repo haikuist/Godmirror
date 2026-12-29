@@ -30,4 +30,6 @@
 
 **Counter-lens.** Foucault: who audits him? Fromm: what anxiety makes this self-command feel safe?
 
-**Plain-language line.** "Whose productivity metrics has he installed inside himself?"
+**Division of labor.** Han owns a quantifiable performance metric turned into self-audit (hours, output, response speed, rest guilt); Foucault owns a norm backed by an institution or a category. If no measurable metric is present, do not use Han's vocabulary; use Fromm, Adler, or Foucault. Do not open with "The tell is..." as a heading.
+
+**Plain-language line (internal prompt — never quote).** "Whose productivity metrics has he installed inside himself?"
